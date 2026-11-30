@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T07:56:52.127Z",
-  "nextUpdateHint": "2026-11-30T08:56:52.127Z",
+  "generatedAt": "2026-11-30T21:14:11.535Z",
+  "nextUpdateHint": "2026-11-30T22:14:11.535Z",
   "counts": {
     "total": 65,
     "paid": 9,
@@ -22,7 +22,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 2669
+      "ms": 2696
     },
     {
       "id": "reddit-israel",
@@ -31,7 +31,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 17387
+      "ms": 33637
     },
     {
       "id": "reddit-telaviv",
@@ -40,7 +40,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 48174
+      "ms": 64579
     },
     {
       "id": "reddit-academic-psych",
@@ -49,7 +49,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 78983
+      "ms": 95511
     },
     {
       "id": "ct-israel-paid",
@@ -58,7 +58,7 @@
       "status": "ok",
       "error": null,
       "count": 4,
-      "ms": 2724
+      "ms": 2701
     },
     {
       "id": "ct-israel-healthy",
@@ -67,7 +67,7 @@
       "status": "ok",
       "error": null,
       "count": 50,
-      "ms": 5362
+      "ms": 5375
     },
     {
       "id": "manual",
@@ -76,7 +76,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 34
+      "ms": 42
     }
   ],
   "items": [
@@ -110,7 +110,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.135Z",
+      "postedAt": "2026-11-30T21:14:11.547Z",
       "tags": [
         "תל אביב",
         "מעבדה",
@@ -120,7 +120,7 @@
       "titleEn": "Tel Aviv University participant pool",
       "rewardNote": "תשלום או קרדיט, לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -153,7 +153,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.135Z",
+      "postedAt": "2026-11-30T21:14:11.547Z",
       "tags": [
         "חיפה",
         "מעבדה"
@@ -162,7 +162,7 @@
       "titleEn": "Technion behavioral lab",
       "rewardNote": "מזומן, לרוב 30–100 ₪ למפגש",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -195,7 +195,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.135Z",
+      "postedAt": "2026-11-30T21:14:11.547Z",
       "tags": [
         "באר שבע",
         "מעבדה"
@@ -204,7 +204,7 @@
       "titleEn": "Ben-Gurion University psychology experiments",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -237,7 +237,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.135Z",
+      "postedAt": "2026-11-30T21:14:11.547Z",
       "tags": [
         "הרצליה",
         "מעבדה"
@@ -246,49 +246,7 @@
       "titleEn": "Reichman University labs",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
-      "stale": false
-    },
-    {
-      "id": "panel-panel4all",
-      "title": "פאנל פור אול",
-      "summary": "פאנל סקרים ישראלי ותיק. צוברים נקודות על כל סקר וממירים לשוברים/כסף.",
-      "url": "https://www.panel4all.co.il/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "panel",
-      "mode": "online",
-      "language": "he",
-      "reward": {
-        "type": "voucher",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "שובר / כרטיס מתנה"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.134Z",
-      "tags": [
-        "מחקרי שוק",
-        "נקודות"
-      ],
-      "evergreen": true,
-      "titleEn": "Panel4All",
-      "rewardNote": "נקודות → שוברים/העברה כספית",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -321,7 +279,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.134Z",
+      "postedAt": "2026-11-30T21:14:11.546Z",
       "tags": [
         "דעת קהל",
         "מחקרי שוק"
@@ -330,7 +288,7 @@
       "titleEn": "iPanel",
       "rewardNote": "נקודות → שוברים/מזומן",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -363,7 +321,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.134Z",
+      "postedAt": "2026-11-30T21:14:11.546Z",
       "tags": [
         "צרכנות"
       ],
@@ -371,7 +329,7 @@
       "titleEn": "Sekernet",
       "rewardNote": "נקודות/שוברים",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -404,7 +362,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.134Z",
+      "postedAt": "2026-11-30T21:14:11.546Z",
       "tags": [
         "בינלאומי",
         "שוברים"
@@ -413,7 +371,7 @@
       "titleEn": "Toluna Israel",
       "rewardNote": "נקודות → שוברי מתנה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -448,7 +406,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.134Z",
+      "postedAt": "2026-11-30T21:14:11.546Z",
       "tags": [
         "אקדמי",
         "בינלאומי",
@@ -458,7 +416,7 @@
       "titleEn": "Prolific",
       "rewardNote": "£6–£12 לשעה בממוצע",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -491,7 +449,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.134Z",
+      "postedAt": "2026-11-30T21:14:11.546Z",
       "tags": [
         "ירושלים",
         "מעבדה",
@@ -501,7 +459,49 @@
       "titleEn": "Hebrew University participant pool",
       "rewardNote": "כ-40–80 ₪ לשעה בניסויי מעבדה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
+      "stale": false
+    },
+    {
+      "id": "panel-panel4all",
+      "title": "פאנל פור אול",
+      "summary": "פאנל סקרים ישראלי ותיק. צוברים נקודות על כל סקר וממירים לשוברים/כסף.",
+      "url": "https://www.panel4all.co.il/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "panel",
+      "mode": "online",
+      "language": "he",
+      "reward": {
+        "type": "voucher",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "שובר / כרטיס מתנה"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-11-30T21:14:11.545Z",
+      "tags": [
+        "מחקרי שוק",
+        "נקודות"
+      ],
+      "evergreen": true,
+      "titleEn": "Panel4All",
+      "rewardNote": "נקודות → שוברים/העברה כספית",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-11-30T07:56:52.132Z",
+      "postedAt": "2026-11-30T21:14:11.543Z",
       "tags": [
         "אקדמי",
         "סקרים מקוונים",
@@ -544,88 +544,7 @@
       "titleEn": "Midgam Project",
       "rewardNote": "כ-10–60 ₪ לסקר (לפי אורך)",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
-      "stale": false
-    },
-    {
-      "id": "8eaef1c14ebf",
-      "title": "Assessment of Pupil Light Responses and Vision Function in Patients With Turner Syndrome",
-      "summary": "This study will assess retinal function in females with Turner syndrome (TS) using chromatic pupilloperimetry, a noninvasive test that measures pupil responses to different colors and light intensities. The study will enroll 200 participants: 50 with monosomic TS, 50 with mosaic TS, and 100 healthy females of similar ages. Testing will evaluate pupil responses associated with rod, cone, and…",
-      "url": "https://clinicaltrials.gov/study/NCT07962968",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel HaShomer",
-      "scope": "israel",
-      "eligibility": {
-        "gender": "female",
-        "ageMin": 16,
-        "ageMax": 50,
-        "requires": [
-          "patients"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "אבחנה רפואית",
-          "נשים בלבד",
-          "גיל 16–50"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Sheba Medical Center",
-        "NCT07962968"
-      ],
-      "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
-      "stale": false
-    },
-    {
-      "id": "2d4ffcc71d2e",
-      "title": "Evaluating the Safety and Clinical Efficacy of the BAIBYS™ System in Intracytoplasmic Sperm Injection (ICSI)",
-      "summary": "This study looks at an investigational automated, artificial intelligence (AI)-based sperm selection technology called the BAIBYS™ System. We want to see how it compares to current methods in terms of efficiency and effectiveness in producing high-quality Embryos, which can lead to successful pregnancies and healthy babies.\nInfertility impacts about 15% of couples globally, with male issues…",
-      "url": "https://clinicaltrials.gov/study/NCT06990906",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel Aviv",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 21,
-        "ageMax": 42,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "הריון / לאחר לידה",
-          "גיל 21–42"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Assuta Medical Center",
-        "NCT06990906"
-      ],
-      "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -667,14 +586,14 @@
         "NCT07763990"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
-      "id": "b733af82cd86",
-      "title": "Multifocal Chromatic Pupilloperimetry in Patients With Pseudotumor Cerebri and Healthy Subjects.",
-      "summary": "PTC(Pseudotumor cerebri) patients may develop increased Intracranial pressure (ICP) that can produces increased pressure around the distal optic nerve,which is likely followed by venule compression, ischemia, and loss of visual function.Vision loss in PTC is most commonly characterized by standard automated perimetry to measure peripheral visual field sensitivity.\nPupillometry is a promising…",
-      "url": "https://clinicaltrials.gov/study/NCT03304314",
+      "id": "8eaef1c14ebf",
+      "title": "Assessment of Pupil Light Responses and Vision Function in Patients With Turner Syndrome",
+      "summary": "This study will assess retinal function in females with Turner syndrome (TS) using chromatic pupilloperimetry, a noninvasive test that measures pupil responses to different colors and light intensities. The study will enroll 200 participants: 50 with monosomic TS, 50 with mosaic TS, and 100 healthy females of similar ages. Testing will evaluate pupil responses associated with rod, cone, and…",
+      "url": "https://clinicaltrials.gov/study/NCT07962968",
       "source": "ct-israel-healthy",
       "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
       "kind": "clinical",
@@ -685,29 +604,70 @@
       "location": "Tel HaShomer",
       "scope": "israel",
       "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 80,
+        "gender": "female",
+        "ageMin": 16,
+        "ageMax": 50,
         "requires": [
           "patients"
         ],
         "countryOnly": null,
         "notes": [
           "אבחנה רפואית",
-          "גיל 18–80"
+          "נשים בלבד",
+          "גיל 16–50"
         ]
       },
       "formType": "other",
       "autofill": false,
-      "postedAt": "2026-11-25T00:00:00.000Z",
+      "postedAt": "2026-11-27T00:00:00.000Z",
       "tags": [
         "מתנדבים בריאים",
         "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
         "Sheba Medical Center",
-        "NCT03304314"
+        "NCT07962968"
       ],
-      "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "firstSeen": "2026-11-27T18:50:37.082Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
+      "stale": false
+    },
+    {
+      "id": "2d4ffcc71d2e",
+      "title": "Evaluating the Safety and Clinical Efficacy of the BAIBYS™ System in Intracytoplasmic Sperm Injection (ICSI)",
+      "summary": "This study looks at an investigational automated, artificial intelligence (AI)-based sperm selection technology called the BAIBYS™ System. We want to see how it compares to current methods in terms of efficiency and effectiveness in producing high-quality Embryos, which can lead to successful pregnancies and healthy babies.\nInfertility impacts about 15% of couples globally, with male issues…",
+      "url": "https://clinicaltrials.gov/study/NCT06990906",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel Aviv",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 21,
+        "ageMax": 42,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "הריון / לאחר לידה",
+          "גיל 21–42"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Assuta Medical Center",
+        "NCT06990906"
+      ],
+      "firstSeen": "2026-11-27T18:50:37.082Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -744,7 +704,7 @@
         "NCT02023073"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -781,7 +741,7 @@
         "NCT07474987"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -822,7 +782,47 @@
         "NCT07958977"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
+      "stale": false
+    },
+    {
+      "id": "b733af82cd86",
+      "title": "Multifocal Chromatic Pupilloperimetry in Patients With Pseudotumor Cerebri and Healthy Subjects.",
+      "summary": "PTC(Pseudotumor cerebri) patients may develop increased Intracranial pressure (ICP) that can produces increased pressure around the distal optic nerve,which is likely followed by venule compression, ischemia, and loss of visual function.Vision loss in PTC is most commonly characterized by standard automated perimetry to measure peripheral visual field sensitivity.\nPupillometry is a promising…",
+      "url": "https://clinicaltrials.gov/study/NCT03304314",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel HaShomer",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 80,
+        "requires": [
+          "patients"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "אבחנה רפואית",
+          "גיל 18–80"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-25T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Sheba Medical Center",
+        "NCT03304314"
+      ],
+      "firstSeen": "2026-11-25T22:24:45.787Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -863,7 +863,7 @@
         "NCT07957963"
       ],
       "firstSeen": "2026-11-24T17:29:48.219Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -900,7 +900,7 @@
         "NCT02030366"
       ],
       "firstSeen": "2026-11-23T21:12:59.354Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -940,7 +940,7 @@
         "NCT04970056"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -985,7 +985,7 @@
         "NCT00231400"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1022,7 +1022,7 @@
         "NCT07879040"
       ],
       "firstSeen": "2026-10-16T12:17:25.782Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1062,7 +1062,7 @@
         "NCT05735704"
       ],
       "firstSeen": "2026-10-15T13:19:38.632Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1101,7 +1101,7 @@
         "NCT05024188"
       ],
       "firstSeen": "2026-10-13T15:52:24.312Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1140,7 +1140,7 @@
         "NCT07868861"
       ],
       "firstSeen": "2026-10-09T16:06:06.963Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1179,47 +1179,7 @@
         "NCT07594613"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
-      "stale": false
-    },
-    {
-      "id": "beb7f304202a",
-      "title": "Collection of Donated Placenta for Isolation of Mitochondria for Research and for Future Use in Mitochondrial Augmentation Therapies",
-      "summary": "Placenta will be collected and from these, mitochondrial will be harvested. Mitochondria will be used in mitochondrial augmentation therapy.",
-      "url": "https://clinicaltrials.gov/study/NCT03762512",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Ramat Gan",
-      "scope": "israel",
-      "eligibility": {
-        "gender": "female",
-        "ageMin": 18,
-        "ageMax": 45,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "נשים בלבד",
-          "גיל 18–45"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-10-08T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Sheba Medical Center Hospital- Tel Hashomer",
-        "NCT03762512"
-      ],
-      "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1259,7 +1219,47 @@
         "NCT07628764"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
+      "stale": false
+    },
+    {
+      "id": "beb7f304202a",
+      "title": "Collection of Donated Placenta for Isolation of Mitochondria for Research and for Future Use in Mitochondrial Augmentation Therapies",
+      "summary": "Placenta will be collected and from these, mitochondrial will be harvested. Mitochondria will be used in mitochondrial augmentation therapy.",
+      "url": "https://clinicaltrials.gov/study/NCT03762512",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Ramat Gan",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": 18,
+        "ageMax": 45,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "נשים בלבד",
+          "גיל 18–45"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-10-08T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Sheba Medical Center Hospital- Tel Hashomer",
+        "NCT03762512"
+      ],
+      "firstSeen": "2026-10-08T16:22:58.485Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1299,7 +1299,7 @@
         "NCT05224726"
       ],
       "firstSeen": "2026-09-30T13:35:29.841Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1341,7 +1341,7 @@
         "NCT07759895"
       ],
       "firstSeen": "2026-09-29T15:41:16.519Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1382,7 +1382,7 @@
         "NCT07703917"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1420,7 +1420,7 @@
         "NCT05963711"
       ],
       "firstSeen": "2026-09-23T16:47:04.703Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1457,7 +1457,7 @@
         "NCT05923944"
       ],
       "firstSeen": "2026-09-18T14:56:04.911Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1496,7 +1496,7 @@
         "NCT06494826"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1536,7 +1536,7 @@
         "NCT06849037"
       ],
       "firstSeen": "2026-09-15T13:27:03.422Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1579,7 +1579,7 @@
         "NCT07808983"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1618,7 +1618,7 @@
         "NCT07808892"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1657,7 +1657,7 @@
         "NCT07725237"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1698,7 +1698,7 @@
         "NCT06049784"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1738,7 +1738,7 @@
         "NCT03626844"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1776,7 +1776,7 @@
         "NCT03334708"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1818,47 +1818,7 @@
         "NCT05837884"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
-      "stale": false
-    },
-    {
-      "id": "7f1e2989e948",
-      "title": "The Role of Microbiome in Recurrent Obesity Before and After Antibiotic/Placebo Treatment",
-      "summary": "This past century witnessed a significant increase in the prevalence of obesity. Successful weight loss maintenance is defined as losing at least 10% of the initial body weight and maintaining it for at least one year. However, keeping a low body weight is rarely maintained, as 80% of people who lost 10% of their body weight will return to their initial weight within a year. Although there is no…",
-      "url": "https://clinicaltrials.gov/study/NCT06681246",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Rehovot",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 65,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "גיל 10+",
-          "גיל 18–65"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-08-11T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Weizmann Institute of Science",
-        "NCT06681246"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1900,7 +1860,47 @@
         "NCT05133804"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
+      "stale": false
+    },
+    {
+      "id": "7f1e2989e948",
+      "title": "The Role of Microbiome in Recurrent Obesity Before and After Antibiotic/Placebo Treatment",
+      "summary": "This past century witnessed a significant increase in the prevalence of obesity. Successful weight loss maintenance is defined as losing at least 10% of the initial body weight and maintaining it for at least one year. However, keeping a low body weight is rarely maintained, as 80% of people who lost 10% of their body weight will return to their initial weight within a year. Although there is no…",
+      "url": "https://clinicaltrials.gov/study/NCT06681246",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Rehovot",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 65,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 10+",
+          "גיל 18–65"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-08-11T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Weizmann Institute of Science",
+        "NCT06681246"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1939,7 +1939,7 @@
         "NCT04477785"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -1982,7 +1982,7 @@
         "NCT07714902"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2026,7 +2026,7 @@
         "NCT06235749"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2068,7 +2068,7 @@
         "NCT07362992"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2107,7 +2107,7 @@
         "NCT07311395"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2148,7 +2148,7 @@
         "NCT06963047"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2187,7 +2187,7 @@
         "NCT07620002"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2225,7 +2225,7 @@
         "NCT07620067"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2264,7 +2264,7 @@
         "NCT07495865"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2304,7 +2304,7 @@
         "NCT07430358"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2342,7 +2342,7 @@
         "NCT05325736"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2379,7 +2379,7 @@
         "NCT07596576"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2421,7 +2421,7 @@
         "NCT07038785"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2458,7 +2458,7 @@
         "NCT07580612"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2495,7 +2495,7 @@
         "NCT07558928"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2532,7 +2532,7 @@
         "NCT05253560"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2579,7 +2579,7 @@
         "NCT03451968"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2625,7 +2625,7 @@
         "NCT06764693"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2664,7 +2664,7 @@
         "NCT07321171"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     },
     {
@@ -2701,7 +2701,7 @@
         "NCT06605079"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-11-30T07:56:52.127Z",
+      "lastSeen": "2026-11-30T21:14:11.535Z",
       "stale": false
     }
   ]
