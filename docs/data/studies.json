@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T10:42:23.790Z",
-  "nextUpdateHint": "2026-12-01T11:42:23.790Z",
+  "generatedAt": "2026-12-02T08:47:43.513Z",
+  "nextUpdateHint": "2026-12-02T09:47:43.513Z",
   "counts": {
-    "total": 65,
+    "total": 69,
     "paid": 9,
     "autofillable": 0,
     "evergreen": 11,
-    "stale": 0
+    "stale": 4
   },
   "sources": [
     {
@@ -22,7 +22,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 2676
+      "ms": 2610
     },
     {
       "id": "reddit-israel",
@@ -31,7 +31,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 33483
+      "ms": 33244
     },
     {
       "id": "reddit-telaviv",
@@ -40,7 +40,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 40113
+      "ms": 63909
     },
     {
       "id": "reddit-academic-psych",
@@ -49,7 +49,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 70915
+      "ms": 94547
     },
     {
       "id": "ct-israel-paid",
@@ -58,7 +58,7 @@
       "status": "ok",
       "error": null,
       "count": 4,
-      "ms": 2713
+      "ms": 2661
     },
     {
       "id": "ct-israel-healthy",
@@ -67,7 +67,7 @@
       "status": "ok",
       "error": null,
       "count": 50,
-      "ms": 5380
+      "ms": 5272
     },
     {
       "id": "manual",
@@ -76,7 +76,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 35
+      "ms": 45
     }
   ],
   "items": [
@@ -110,7 +110,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.800Z",
+      "postedAt": "2026-12-02T08:47:43.525Z",
       "tags": [
         "תל אביב",
         "מעבדה",
@@ -120,7 +120,7 @@
       "titleEn": "Tel Aviv University participant pool",
       "rewardNote": "תשלום או קרדיט, לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -153,7 +153,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.800Z",
+      "postedAt": "2026-12-02T08:47:43.525Z",
       "tags": [
         "חיפה",
         "מעבדה"
@@ -162,7 +162,7 @@
       "titleEn": "Technion behavioral lab",
       "rewardNote": "מזומן, לרוב 30–100 ₪ למפגש",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -195,7 +195,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.800Z",
+      "postedAt": "2026-12-02T08:47:43.525Z",
       "tags": [
         "באר שבע",
         "מעבדה"
@@ -204,7 +204,7 @@
       "titleEn": "Ben-Gurion University psychology experiments",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -237,7 +237,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.800Z",
+      "postedAt": "2026-12-02T08:47:43.525Z",
       "tags": [
         "הרצליה",
         "מעבדה"
@@ -246,7 +246,7 @@
       "titleEn": "Reichman University labs",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -279,7 +279,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.799Z",
+      "postedAt": "2026-12-02T08:47:43.524Z",
       "tags": [
         "מחקרי שוק",
         "נקודות"
@@ -288,7 +288,7 @@
       "titleEn": "Panel4All",
       "rewardNote": "נקודות → שוברים/העברה כספית",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -321,7 +321,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.799Z",
+      "postedAt": "2026-12-02T08:47:43.524Z",
       "tags": [
         "דעת קהל",
         "מחקרי שוק"
@@ -330,7 +330,7 @@
       "titleEn": "iPanel",
       "rewardNote": "נקודות → שוברים/מזומן",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -363,7 +363,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.799Z",
+      "postedAt": "2026-12-02T08:47:43.524Z",
       "tags": [
         "צרכנות"
       ],
@@ -371,7 +371,7 @@
       "titleEn": "Sekernet",
       "rewardNote": "נקודות/שוברים",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -404,7 +404,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.799Z",
+      "postedAt": "2026-12-02T08:47:43.524Z",
       "tags": [
         "בינלאומי",
         "שוברים"
@@ -413,7 +413,7 @@
       "titleEn": "Toluna Israel",
       "rewardNote": "נקודות → שוברי מתנה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -448,7 +448,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.799Z",
+      "postedAt": "2026-12-02T08:47:43.524Z",
       "tags": [
         "אקדמי",
         "בינלאומי",
@@ -458,7 +458,7 @@
       "titleEn": "Prolific",
       "rewardNote": "£6–£12 לשעה בממוצע",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -491,7 +491,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.799Z",
+      "postedAt": "2026-12-02T08:47:43.524Z",
       "tags": [
         "ירושלים",
         "מעבדה",
@@ -501,7 +501,7 @@
       "titleEn": "Hebrew University participant pool",
       "rewardNote": "כ-40–80 ₪ לשעה בניסויי מעבדה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-01T10:42:23.797Z",
+      "postedAt": "2026-12-02T08:47:43.521Z",
       "tags": [
         "אקדמי",
         "סקרים מקוונים",
@@ -544,7 +544,248 @@
       "titleEn": "Midgam Project",
       "rewardNote": "כ-10–60 ₪ לסקר (לפי אורך)",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "7b5e57c815b7",
+      "title": "OvariAn Secretome and Integrated HealthSpan",
+      "summary": "The OASIS study aims to identify and characterize circulating molecular signatures associated with ovarian aging, and to determine how these signatures relate to multidomain healthspan during the menopausal transition. The study consists of three parts. Part 1 is a retrospective analysis of existing clinical data and stored biospecimens from approximately 500 women aged 50-85 years. Part 2 is a…",
+      "url": "https://clinicaltrials.gov/study/NCT07950579",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Ramat Gan",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": 40,
+        "ageMax": 85,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 50–85",
+          "נשים בלבד",
+          "גיל 40–85"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Sheba Medical Center",
+        "NCT07950579"
+      ],
+      "firstSeen": "2026-12-02T08:47:43.513Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "6c5f13407fda",
+      "title": "Castor Oil Ingestion and Balloon Catheter for Labor Induction in Nulliparous",
+      "summary": "The goal of this randomized controlled trial is to examine the efficacy of combining castor oil ingestion with extra-amniotic single balloon catheter for cervical ripening on time from induction to delivery in nulliparous women.\nThe main question it aims to answer are:\nDoes the addition of the use of castor oil to extra-amniotic single balloon reduce the time until birth? Does the addition of the…",
+      "url": "https://clinicaltrials.gov/study/NCT06325007",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Nazareth",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": 18,
+        "ageMax": 60,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "נשים בלבד",
+          "גיל 18–60"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Holy Family hospital, Nazareth",
+        "Holy Family Hospital",
+        "NCT06325007"
+      ],
+      "firstSeen": "2026-12-02T08:47:43.513Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "5d94978faa14",
+      "title": "Programmed Intermittent Epidural Bolus Compared With Continuous Infusion in Multiparous Women",
+      "summary": "The goal of this randomized controlled trial is to examine the impact of programmed intermittent bolus epidural analgesia technique on the incidence of breakthrough pain during labor in multiparous women compared to continuous epidural infusion.\nmultiparous women will randomly be divided during labor into two groups; study group will receive mix of Bupivacaine and fentanyl once (bolus) every 60…",
+      "url": "https://clinicaltrials.gov/study/NCT06580327",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Nazareth",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "נשים בלבד"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Holy Family Hospital",
+        "NCT06580327"
+      ],
+      "firstSeen": "2026-12-02T08:47:43.513Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "485f4232e773",
+      "title": "PIEB Compared With CEI on Breakthrough Pain in Nulliparous Women",
+      "summary": "The goal of this randomized controlled trial is to examine the impact of programmed intermittent bolus epidural analgesia technique on the incidence of breakthrough pain during labor in nulliparous women compared to continuous epidural infusion.\nNulliparous women will randomly be divided during labor into two groups; study group will receive mix of Bupivacaine and fentanyl once (bolus) every 60…",
+      "url": "https://clinicaltrials.gov/study/NCT06494280",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Nazareth",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "נשים בלבד"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Holy Family Hospital",
+        "NCT06494280"
+      ],
+      "firstSeen": "2026-12-02T08:47:43.513Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "2d4ffcc71d2e",
+      "title": "Evaluating the Safety and Clinical Efficacy of the BAIBYS™ System in Intracytoplasmic Sperm Injection (ICSI)",
+      "summary": "This study looks at an investigational automated, artificial intelligence (AI)-based sperm selection technology called the BAIBYS™ System. We want to see how it compares to current methods in terms of efficiency and effectiveness in producing high-quality Embryos, which can lead to successful pregnancies and healthy babies.\nInfertility impacts about 15% of couples globally, with male issues…",
+      "url": "https://clinicaltrials.gov/study/NCT06990906",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel Aviv",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 21,
+        "ageMax": 42,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "הריון / לאחר לידה",
+          "גיל 21–42"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Assuta Medical Center",
+        "NCT06990906"
+      ],
+      "firstSeen": "2026-11-27T18:50:37.082Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "8eaef1c14ebf",
+      "title": "Assessment of Pupil Light Responses and Vision Function in Patients With Turner Syndrome",
+      "summary": "This study will assess retinal function in females with Turner syndrome (TS) using chromatic pupilloperimetry, a noninvasive test that measures pupil responses to different colors and light intensities. The study will enroll 200 participants: 50 with monosomic TS, 50 with mosaic TS, and 100 healthy females of similar ages. Testing will evaluate pupil responses associated with rod, cone, and…",
+      "url": "https://clinicaltrials.gov/study/NCT07962968",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel HaShomer",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": 16,
+        "ageMax": 50,
+        "requires": [
+          "patients"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "אבחנה רפואית",
+          "נשים בלבד",
+          "גיל 16–50"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Sheba Medical Center",
+        "NCT07962968"
+      ],
+      "firstSeen": "2026-11-27T18:50:37.082Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -586,125 +827,7 @@
         "NCT07763990"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "8eaef1c14ebf",
-      "title": "Assessment of Pupil Light Responses and Vision Function in Patients With Turner Syndrome",
-      "summary": "This study will assess retinal function in females with Turner syndrome (TS) using chromatic pupilloperimetry, a noninvasive test that measures pupil responses to different colors and light intensities. The study will enroll 200 participants: 50 with monosomic TS, 50 with mosaic TS, and 100 healthy females of similar ages. Testing will evaluate pupil responses associated with rod, cone, and…",
-      "url": "https://clinicaltrials.gov/study/NCT07962968",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel HaShomer",
-      "scope": "israel",
-      "eligibility": {
-        "gender": "female",
-        "ageMin": 16,
-        "ageMax": 50,
-        "requires": [
-          "patients"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "אבחנה רפואית",
-          "נשים בלבד",
-          "גיל 16–50"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Sheba Medical Center",
-        "NCT07962968"
-      ],
-      "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "2d4ffcc71d2e",
-      "title": "Evaluating the Safety and Clinical Efficacy of the BAIBYS™ System in Intracytoplasmic Sperm Injection (ICSI)",
-      "summary": "This study looks at an investigational automated, artificial intelligence (AI)-based sperm selection technology called the BAIBYS™ System. We want to see how it compares to current methods in terms of efficiency and effectiveness in producing high-quality Embryos, which can lead to successful pregnancies and healthy babies.\nInfertility impacts about 15% of couples globally, with male issues…",
-      "url": "https://clinicaltrials.gov/study/NCT06990906",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel Aviv",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 21,
-        "ageMax": 42,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "הריון / לאחר לידה",
-          "גיל 21–42"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Assuta Medical Center",
-        "NCT06990906"
-      ],
-      "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "86cf8057c279",
-      "title": "Determination of Physical Parameters Relevant to Ophthalmic Lasers",
-      "summary": "The use of lasers in medicine in general, and diagnosis and treatment in ophthalmology in particular, increased significantly. Making retinal surgery using lasers have become increasingly common. The goal: to diagnose eye diseases safely",
-      "url": "https://clinicaltrials.gov/study/NCT02023073",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel HaShomer",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 40,
-        "requires": [],
-        "countryOnly": null,
-        "notes": [
-          "גיל 18–40"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Goldschleger Eye Research Institute, Sheba Medical Center,",
-        "NCT02023073"
-      ],
-      "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -741,7 +864,44 @@
         "NCT07474987"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "86cf8057c279",
+      "title": "Determination of Physical Parameters Relevant to Ophthalmic Lasers",
+      "summary": "The use of lasers in medicine in general, and diagnosis and treatment in ophthalmology in particular, increased significantly. Making retinal surgery using lasers have become increasingly common. The goal: to diagnose eye diseases safely",
+      "url": "https://clinicaltrials.gov/study/NCT02023073",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel HaShomer",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 40,
+        "requires": [],
+        "countryOnly": null,
+        "notes": [
+          "גיל 18–40"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-25T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Goldschleger Eye Research Institute, Sheba Medical Center,",
+        "NCT02023073"
+      ],
+      "firstSeen": "2026-11-25T22:24:45.787Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -782,7 +942,7 @@
         "NCT07958977"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -822,7 +982,7 @@
         "NCT03304314"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -863,7 +1023,7 @@
         "NCT07957963"
       ],
       "firstSeen": "2026-11-24T17:29:48.219Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -900,7 +1060,7 @@
         "NCT02030366"
       ],
       "firstSeen": "2026-11-23T21:12:59.354Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -940,7 +1100,7 @@
         "NCT04970056"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -985,7 +1145,7 @@
         "NCT00231400"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1022,7 +1182,7 @@
         "NCT07879040"
       ],
       "firstSeen": "2026-10-16T12:17:25.782Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1062,7 +1222,7 @@
         "NCT05735704"
       ],
       "firstSeen": "2026-10-15T13:19:38.632Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1101,7 +1261,7 @@
         "NCT05024188"
       ],
       "firstSeen": "2026-10-13T15:52:24.312Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1140,7 +1300,7 @@
         "NCT07868861"
       ],
       "firstSeen": "2026-10-09T16:06:06.963Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1179,47 +1339,7 @@
         "NCT07594613"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "18e0914e7882",
-      "title": "Within-Individual Variability of Resting Metabolic Rate Over 12 Weeks",
-      "summary": "This prospective observational study aims to characterize within-individual variability in resting metabolic rate (RMR) over a 12-week period using high-frequency repeated measurements under standardized conditions. Participants will undergo RMR assessments three times per week using whole-room indirect calorimetry.\nThe study will quantify the magnitude of physiological variability in RMR,…",
-      "url": "https://clinicaltrials.gov/study/NCT07628764",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel Aviv",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 65,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "גיל 12+",
-          "גיל 18–65"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-10-08T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Sylvan Adams Sport Science Institute",
-        "NCT07628764"
-      ],
-      "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1259,7 +1379,47 @@
         "NCT03762512"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "18e0914e7882",
+      "title": "Within-Individual Variability of Resting Metabolic Rate Over 12 Weeks",
+      "summary": "This prospective observational study aims to characterize within-individual variability in resting metabolic rate (RMR) over a 12-week period using high-frequency repeated measurements under standardized conditions. Participants will undergo RMR assessments three times per week using whole-room indirect calorimetry.\nThe study will quantify the magnitude of physiological variability in RMR,…",
+      "url": "https://clinicaltrials.gov/study/NCT07628764",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel Aviv",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 65,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 12+",
+          "גיל 18–65"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-10-08T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Sylvan Adams Sport Science Institute",
+        "NCT07628764"
+      ],
+      "firstSeen": "2026-10-08T16:22:58.485Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1299,7 +1459,7 @@
         "NCT05224726"
       ],
       "firstSeen": "2026-09-30T13:35:29.841Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1341,7 +1501,7 @@
         "NCT07759895"
       ],
       "firstSeen": "2026-09-29T15:41:16.519Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1382,7 +1542,7 @@
         "NCT07703917"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1420,7 +1580,7 @@
         "NCT05963711"
       ],
       "firstSeen": "2026-09-23T16:47:04.703Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1457,46 +1617,7 @@
         "NCT05923944"
       ],
       "firstSeen": "2026-09-18T14:56:04.911Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "1f6bb49bf746",
-      "title": "Decoding the Clinical Impact of Host and Microbial Intestinal Proteomic Landscape in Crohn's Disease",
-      "summary": "In this study, the investigators will explore our protein-based platform assessing commensals potentially contributing to features of CD, while assessing the global composition and abundance of AMPs expressed in the GI tract under specific CD-relevant clinical contexts. This would enable us to (a) identify new commensals contributing to features of CD spectrum and various sub-types; (b) uncover…",
-      "url": "https://clinicaltrials.gov/study/NCT06494826",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Afula",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": null,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "גיל 18+"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-09-15T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Emek medical center",
-        "NCT06494826"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1536,7 +1657,46 @@
         "NCT06849037"
       ],
       "firstSeen": "2026-09-15T13:27:03.422Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "1f6bb49bf746",
+      "title": "Decoding the Clinical Impact of Host and Microbial Intestinal Proteomic Landscape in Crohn's Disease",
+      "summary": "In this study, the investigators will explore our protein-based platform assessing commensals potentially contributing to features of CD, while assessing the global composition and abundance of AMPs expressed in the GI tract under specific CD-relevant clinical contexts. This would enable us to (a) identify new commensals contributing to features of CD spectrum and various sub-types; (b) uncover…",
+      "url": "https://clinicaltrials.gov/study/NCT06494826",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Afula",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": null,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 18+"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-09-15T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Emek medical center",
+        "NCT06494826"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1579,7 +1739,7 @@
         "NCT07808983"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1618,7 +1778,7 @@
         "NCT07808892"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1657,7 +1817,7 @@
         "NCT07725237"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1698,7 +1858,7 @@
         "NCT06049784"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1738,7 +1898,7 @@
         "NCT03626844"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1776,7 +1936,47 @@
         "NCT03334708"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "7f1e2989e948",
+      "title": "The Role of Microbiome in Recurrent Obesity Before and After Antibiotic/Placebo Treatment",
+      "summary": "This past century witnessed a significant increase in the prevalence of obesity. Successful weight loss maintenance is defined as losing at least 10% of the initial body weight and maintaining it for at least one year. However, keeping a low body weight is rarely maintained, as 80% of people who lost 10% of their body weight will return to their initial weight within a year. Although there is no…",
+      "url": "https://clinicaltrials.gov/study/NCT06681246",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Rehovot",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 65,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 10+",
+          "גיל 18–65"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-08-11T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Weizmann Institute of Science",
+        "NCT06681246"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1818,7 +2018,7 @@
         "NCT05837884"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1860,47 +2060,7 @@
         "NCT05133804"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "7f1e2989e948",
-      "title": "The Role of Microbiome in Recurrent Obesity Before and After Antibiotic/Placebo Treatment",
-      "summary": "This past century witnessed a significant increase in the prevalence of obesity. Successful weight loss maintenance is defined as losing at least 10% of the initial body weight and maintaining it for at least one year. However, keeping a low body weight is rarely maintained, as 80% of people who lost 10% of their body weight will return to their initial weight within a year. Although there is no…",
-      "url": "https://clinicaltrials.gov/study/NCT06681246",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Rehovot",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 65,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "גיל 10+",
-          "גיל 18–65"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-08-11T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Weizmann Institute of Science",
-        "NCT06681246"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1939,7 +2099,7 @@
         "NCT04477785"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -1982,7 +2142,7 @@
         "NCT07714902"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2026,7 +2186,7 @@
         "NCT06235749"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2068,7 +2228,7 @@
         "NCT07362992"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2107,7 +2267,7 @@
         "NCT07311395"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2148,7 +2308,45 @@
         "NCT06963047"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "f8061538ec4c",
+      "title": "GnRH for Luteal Support - Mechanism of Action",
+      "summary": "This prospective observational study will include women undergoing IVF treatment with a GnRH antagonist protocol and fresh embryo transfer at the IVF unit of Shaare Zedek Medical Center. Patients will undergo controlled ovarian stimulation followed by ovulation triggering with hCG, GnRH agonist, or dual trigger according to OHSS risk. After oocyte retrieval and fertilization by IVF/ICSI, embryos…",
+      "url": "https://clinicaltrials.gov/study/NCT07620067",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Jerusalem",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": 18,
+        "ageMax": 45,
+        "requires": [],
+        "countryOnly": null,
+        "notes": [
+          "נשים בלבד",
+          "גיל 18–45"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-06-02T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Shaare Zedek Medical Center",
+        "NCT07620067"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2187,45 +2385,7 @@
         "NCT07620002"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "f8061538ec4c",
-      "title": "GnRH for Luteal Support - Mechanism of Action",
-      "summary": "This prospective observational study will include women undergoing IVF treatment with a GnRH antagonist protocol and fresh embryo transfer at the IVF unit of Shaare Zedek Medical Center. Patients will undergo controlled ovarian stimulation followed by ovulation triggering with hCG, GnRH agonist, or dual trigger according to OHSS risk. After oocyte retrieval and fertilization by IVF/ICSI, embryos…",
-      "url": "https://clinicaltrials.gov/study/NCT07620067",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Jerusalem",
-      "scope": "israel",
-      "eligibility": {
-        "gender": "female",
-        "ageMin": 18,
-        "ageMax": 45,
-        "requires": [],
-        "countryOnly": null,
-        "notes": [
-          "נשים בלבד",
-          "גיל 18–45"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-06-02T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Shaare Zedek Medical Center",
-        "NCT07620067"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2264,7 +2424,7 @@
         "NCT07495865"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2304,7 +2464,7 @@
         "NCT07430358"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2342,7 +2502,7 @@
         "NCT05325736"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2379,7 +2539,7 @@
         "NCT07596576"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2421,7 +2581,129 @@
         "NCT07038785"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "8f7ae9512a8d",
+      "title": "An Ex-US Study to Assess Treatment Persistence With Risankizumab in Adult Participants With Psoriatic Arthritis",
+      "summary": "Psoriatic arthritis (PsA) is a type of arthritis (swelling and stiffness in the joints) that is frequently seen in trial participants who also have the skin condition psoriasis. It is caused by an overactive immune system where the body attacks healthy tissue by mistake. This study aims to describe the long term usage and effectiveness with risankizumab (RZB) relative to other advanced…",
+      "url": "https://clinicaltrials.gov/study/NCT06764693",
+      "source": "ct-israel-paid",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, תשלום/החזר הוצאות",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": {
+        "type": "unspecified",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "תשלום (סכום לא צוין)"
+      },
+      "paymentConfirmed": false,
+      "location": "Kfar Saba, Ramat Gan, Tel Aviv, Haifa, Jerusalem, Nahariya",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 75,
+        "requires": [
+          "patients"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "אבחנה רפואית",
+          "גיל 18–75"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-02-17T00:00:00.000Z",
+      "tags": [
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Meir Medical Center /ID# 273315",
+        "The Chaim Sheba Medical Center /ID# 273313",
+        "NCT06764693"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "98c1cbc51df4",
+      "title": "Stepped-Care for Suicidal Youth and Children",
+      "summary": "The goal of this RCT study is to test the efficacy of a stratified stepped-care (SSC) model in reducing suicidal thoughts and behaviors (STB) in children and adolescents. The main questions it aims to answer are:\n1. Does the SSC model effectively reduce STB and mental health symptoms?\n2. Can the SSC model improve access to treatment and be cost-effective?\nResearchers will compare the SSC model to…",
+      "url": "https://clinicaltrials.gov/study/NCT07321171",
+      "source": "ct-israel-paid",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, תשלום/החזר הוצאות",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Petah Tikva",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 6,
+        "ageMax": 18,
+        "requires": [
+          "patients"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "אבחנה רפואית",
+          "גיל 6–18"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-01-06T00:00:00.000Z",
+      "tags": [
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Shneider children's Medical Center",
+        "NCT07321171"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
+      "stale": false
+    },
+    {
+      "id": "53f0a4dfabe2",
+      "title": "Enhancing Palliative Care in ICU",
+      "summary": "The aim of this study is to reduce the suffering in intensive care through palliative care consultations.",
+      "url": "https://clinicaltrials.gov/study/NCT06605079",
+      "source": "ct-israel-paid",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, תשלום/החזר הוצאות",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Jerusalem",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": [
+          "גיל 18+"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2025-09-30T00:00:00.000Z",
+      "tags": [
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "General Intensive Care Unit, Hadassah Medical Organisation",
+        "The Coronary Care Intensive Care Unit, Hadassah Hospital, Ein Kerem",
+        "NCT06605079"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-02T08:47:43.513Z",
       "stale": false
     },
     {
@@ -2459,7 +2741,7 @@
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
       "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
+      "stale": true
     },
     {
       "id": "f3621fe4a642",
@@ -2496,7 +2778,7 @@
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
       "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
+      "stale": true
     },
     {
       "id": "5d6a7652fab5",
@@ -2533,7 +2815,7 @@
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
       "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
+      "stale": true
     },
     {
       "id": "d30c1a45a940",
@@ -2580,129 +2862,7 @@
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
       "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "8f7ae9512a8d",
-      "title": "An Ex-US Study to Assess Treatment Persistence With Risankizumab in Adult Participants With Psoriatic Arthritis",
-      "summary": "Psoriatic arthritis (PsA) is a type of arthritis (swelling and stiffness in the joints) that is frequently seen in trial participants who also have the skin condition psoriasis. It is caused by an overactive immune system where the body attacks healthy tissue by mistake. This study aims to describe the long term usage and effectiveness with risankizumab (RZB) relative to other advanced…",
-      "url": "https://clinicaltrials.gov/study/NCT06764693",
-      "source": "ct-israel-paid",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, תשלום/החזר הוצאות",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": {
-        "type": "unspecified",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "תשלום (סכום לא צוין)"
-      },
-      "paymentConfirmed": false,
-      "location": "Kfar Saba, Ramat Gan, Tel Aviv, Haifa, Jerusalem, Nahariya",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 75,
-        "requires": [
-          "patients"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "אבחנה רפואית",
-          "גיל 18–75"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-02-17T00:00:00.000Z",
-      "tags": [
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Meir Medical Center /ID# 273315",
-        "The Chaim Sheba Medical Center /ID# 273313",
-        "NCT06764693"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "98c1cbc51df4",
-      "title": "Stepped-Care for Suicidal Youth and Children",
-      "summary": "The goal of this RCT study is to test the efficacy of a stratified stepped-care (SSC) model in reducing suicidal thoughts and behaviors (STB) in children and adolescents. The main questions it aims to answer are:\n1. Does the SSC model effectively reduce STB and mental health symptoms?\n2. Can the SSC model improve access to treatment and be cost-effective?\nResearchers will compare the SSC model to…",
-      "url": "https://clinicaltrials.gov/study/NCT07321171",
-      "source": "ct-israel-paid",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, תשלום/החזר הוצאות",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Petah Tikva",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 6,
-        "ageMax": 18,
-        "requires": [
-          "patients"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "אבחנה רפואית",
-          "גיל 6–18"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-01-06T00:00:00.000Z",
-      "tags": [
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Shneider children's Medical Center",
-        "NCT07321171"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
-    },
-    {
-      "id": "53f0a4dfabe2",
-      "title": "Enhancing Palliative Care in ICU",
-      "summary": "The aim of this study is to reduce the suffering in intensive care through palliative care consultations.",
-      "url": "https://clinicaltrials.gov/study/NCT06605079",
-      "source": "ct-israel-paid",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, תשלום/החזר הוצאות",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Jerusalem",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": [
-          "גיל 18+"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2025-09-30T00:00:00.000Z",
-      "tags": [
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "General Intensive Care Unit, Hadassah Medical Organisation",
-        "The Coronary Care Intensive Care Unit, Hadassah Hospital, Ein Kerem",
-        "NCT06605079"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-01T10:42:23.790Z",
-      "stale": false
+      "stale": true
     }
   ]
 }
