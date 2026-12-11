@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T03:16:52.954Z",
-  "nextUpdateHint": "2026-12-11T04:16:52.954Z",
+  "generatedAt": "2026-12-11T20:42:24.325Z",
+  "nextUpdateHint": "2026-12-11T21:42:24.325Z",
   "counts": {
-    "total": 67,
+    "total": 66,
     "paid": 9,
     "autofillable": 0,
     "evergreen": 11,
-    "stale": 2
+    "stale": 1
   },
   "sources": [
     {
@@ -22,7 +22,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 3430
+      "ms": 2694
     },
     {
       "id": "reddit-israel",
@@ -31,7 +31,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 10130
+      "ms": 33604
     },
     {
       "id": "reddit-telaviv",
@@ -40,7 +40,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 40971
+      "ms": 40291
     },
     {
       "id": "reddit-academic-psych",
@@ -49,7 +49,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 71843
+      "ms": 71182
     },
     {
       "id": "ct-israel-paid",
@@ -58,7 +58,7 @@
       "status": "ok",
       "error": null,
       "count": 4,
-      "ms": 3507
+      "ms": 2714
     },
     {
       "id": "ct-israel-healthy",
@@ -67,7 +67,7 @@
       "status": "ok",
       "error": null,
       "count": 50,
-      "ms": 6230
+      "ms": 5376
     },
     {
       "id": "manual",
@@ -76,53 +76,10 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 573
+      "ms": 37
     }
   ],
   "items": [
-    {
-      "id": "panel-tau-pool",
-      "title": "מאגר הנבדקים – אוניברסיטת תל אביב",
-      "summary": "מערכת Sona של הפקולטה למדעי החברה בתל אביב: הרשמה לניסויים מקוונים ובמעבדה.",
-      "url": "https://tau-social.sona-systems.com/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "lab",
-      "mode": "hybrid",
-      "language": "he",
-      "reward": {
-        "type": "unspecified",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "תשלום (סכום לא צוין)"
-      },
-      "paymentConfirmed": false,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.966Z",
-      "tags": [
-        "תל אביב",
-        "מעבדה",
-        "Sona"
-      ],
-      "evergreen": true,
-      "titleEn": "Tel Aviv University participant pool",
-      "rewardNote": "תשלום או קרדיט, לפי הניסוי",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
     {
       "id": "panel-technion-lab",
       "title": "המעבדה לכלכלה התנהגותית – הטכניון",
@@ -153,7 +110,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.966Z",
+      "postedAt": "2026-12-11T20:42:24.335Z",
       "tags": [
         "חיפה",
         "מעבדה"
@@ -162,7 +119,7 @@
       "titleEn": "Technion behavioral lab",
       "rewardNote": "מזומן, לרוב 30–100 ₪ למפגש",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -195,7 +152,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.966Z",
+      "postedAt": "2026-12-11T20:42:24.335Z",
       "tags": [
         "באר שבע",
         "מעבדה"
@@ -204,7 +161,7 @@
       "titleEn": "Ben-Gurion University psychology experiments",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -237,7 +194,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.966Z",
+      "postedAt": "2026-12-11T20:42:24.335Z",
       "tags": [
         "הרצליה",
         "מעבדה"
@@ -246,49 +203,7 @@
       "titleEn": "Reichman University labs",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "panel-panel4all",
-      "title": "פאנל פור אול",
-      "summary": "פאנל סקרים ישראלי ותיק. צוברים נקודות על כל סקר וממירים לשוברים/כסף.",
-      "url": "https://www.panel4all.co.il/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "panel",
-      "mode": "online",
-      "language": "he",
-      "reward": {
-        "type": "voucher",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "שובר / כרטיס מתנה"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.965Z",
-      "tags": [
-        "מחקרי שוק",
-        "נקודות"
-      ],
-      "evergreen": true,
-      "titleEn": "Panel4All",
-      "rewardNote": "נקודות → שוברים/העברה כספית",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -321,7 +236,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.965Z",
+      "postedAt": "2026-12-11T20:42:24.334Z",
       "tags": [
         "דעת קהל",
         "מחקרי שוק"
@@ -330,7 +245,7 @@
       "titleEn": "iPanel",
       "rewardNote": "נקודות → שוברים/מזומן",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -363,7 +278,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.965Z",
+      "postedAt": "2026-12-11T20:42:24.334Z",
       "tags": [
         "צרכנות"
       ],
@@ -371,7 +286,7 @@
       "titleEn": "Sekernet",
       "rewardNote": "נקודות/שוברים",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -404,7 +319,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.965Z",
+      "postedAt": "2026-12-11T20:42:24.334Z",
       "tags": [
         "בינלאומי",
         "שוברים"
@@ -413,7 +328,7 @@
       "titleEn": "Toluna Israel",
       "rewardNote": "נקודות → שוברי מתנה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -448,7 +363,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.965Z",
+      "postedAt": "2026-12-11T20:42:24.334Z",
       "tags": [
         "אקדמי",
         "בינלאומי",
@@ -458,7 +373,7 @@
       "titleEn": "Prolific",
       "rewardNote": "£6–£12 לשעה בממוצע",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -491,7 +406,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.965Z",
+      "postedAt": "2026-12-11T20:42:24.334Z",
       "tags": [
         "ירושלים",
         "מעבדה",
@@ -501,7 +416,92 @@
       "titleEn": "Hebrew University participant pool",
       "rewardNote": "כ-40–80 ₪ לשעה בניסויי מעבדה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "panel-tau-pool",
+      "title": "מאגר הנבדקים – אוניברסיטת תל אביב",
+      "summary": "מערכת Sona של הפקולטה למדעי החברה בתל אביב: הרשמה לניסויים מקוונים ובמעבדה.",
+      "url": "https://tau-social.sona-systems.com/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "lab",
+      "mode": "hybrid",
+      "language": "he",
+      "reward": {
+        "type": "unspecified",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "תשלום (סכום לא צוין)"
+      },
+      "paymentConfirmed": false,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-11T20:42:24.334Z",
+      "tags": [
+        "תל אביב",
+        "מעבדה",
+        "Sona"
+      ],
+      "evergreen": true,
+      "titleEn": "Tel Aviv University participant pool",
+      "rewardNote": "תשלום או קרדיט, לפי הניסוי",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "panel-panel4all",
+      "title": "פאנל פור אול",
+      "summary": "פאנל סקרים ישראלי ותיק. צוברים נקודות על כל סקר וממירים לשוברים/כסף.",
+      "url": "https://www.panel4all.co.il/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "panel",
+      "mode": "online",
+      "language": "he",
+      "reward": {
+        "type": "voucher",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "שובר / כרטיס מתנה"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-11T20:42:24.333Z",
+      "tags": [
+        "מחקרי שוק",
+        "נקודות"
+      ],
+      "evergreen": true,
+      "titleEn": "Panel4All",
+      "rewardNote": "נקודות → שוברים/העברה כספית",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-11T03:16:52.962Z",
+      "postedAt": "2026-12-11T20:42:24.332Z",
       "tags": [
         "אקדמי",
         "סקרים מקוונים",
@@ -544,7 +544,7 @@
       "titleEn": "Midgam Project",
       "rewardNote": "כ-10–60 ₪ לסקר (לפי אורך)",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -583,7 +583,7 @@
         "NCT07057986"
       ],
       "firstSeen": "2026-12-09T20:37:04.881Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -624,7 +624,7 @@
         "NCT07831213"
       ],
       "firstSeen": "2026-12-08T20:15:21.052Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -665,7 +665,7 @@
         "NCT07962968"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -703,14 +703,14 @@
         "NCT03334708"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
-      "id": "6c5f13407fda",
-      "title": "Castor Oil Ingestion and Balloon Catheter for Labor Induction in Nulliparous",
-      "summary": "The goal of this randomized controlled trial is to examine the efficacy of combining castor oil ingestion with extra-amniotic single balloon catheter for cervical ripening on time from induction to delivery in nulliparous women.\nThe main question it aims to answer are:\nDoes the addition of the use of castor oil to extra-amniotic single balloon reduce the time until birth? Does the addition of the…",
-      "url": "https://clinicaltrials.gov/study/NCT06325007",
+      "id": "5d94978faa14",
+      "title": "Programmed Intermittent Epidural Bolus Compared With Continuous Infusion in Multiparous Women",
+      "summary": "The goal of this randomized controlled trial is to examine the impact of programmed intermittent bolus epidural analgesia technique on the incidence of breakthrough pain during labor in multiparous women compared to continuous epidural infusion.\nmultiparous women will randomly be divided during labor into two groups; study group will receive mix of Bupivacaine and fentanyl once (bolus) every 60…",
+      "url": "https://clinicaltrials.gov/study/NCT06580327",
       "source": "ct-israel-healthy",
       "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
       "kind": "clinical",
@@ -722,15 +722,14 @@
       "scope": "israel",
       "eligibility": {
         "gender": "female",
-        "ageMin": 18,
-        "ageMax": 60,
+        "ageMin": null,
+        "ageMax": null,
         "requires": [
           "pregnant"
         ],
         "countryOnly": null,
         "notes": [
-          "נשים בלבד",
-          "גיל 18–60"
+          "נשים בלבד"
         ]
       },
       "formType": "other",
@@ -739,12 +738,50 @@
       "tags": [
         "מתנדבים בריאים",
         "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Holy Family hospital, Nazareth",
         "Holy Family Hospital",
-        "NCT06325007"
+        "NCT06580327"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "485f4232e773",
+      "title": "PIEB Compared With CEI on Breakthrough Pain in Nulliparous Women",
+      "summary": "The goal of this randomized controlled trial is to examine the impact of programmed intermittent bolus epidural analgesia technique on the incidence of breakthrough pain during labor in nulliparous women compared to continuous epidural infusion.\nNulliparous women will randomly be divided during labor into two groups; study group will receive mix of Bupivacaine and fentanyl once (bolus) every 60…",
+      "url": "https://clinicaltrials.gov/study/NCT06494280",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Nazareth",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "נשים בלבד"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Holy Family Hospital",
+        "NCT06494280"
+      ],
+      "firstSeen": "2026-12-02T08:47:43.513Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -785,14 +822,14 @@
         "NCT07950579"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
-      "id": "5d94978faa14",
-      "title": "Programmed Intermittent Epidural Bolus Compared With Continuous Infusion in Multiparous Women",
-      "summary": "The goal of this randomized controlled trial is to examine the impact of programmed intermittent bolus epidural analgesia technique on the incidence of breakthrough pain during labor in multiparous women compared to continuous epidural infusion.\nmultiparous women will randomly be divided during labor into two groups; study group will receive mix of Bupivacaine and fentanyl once (bolus) every 60…",
-      "url": "https://clinicaltrials.gov/study/NCT06580327",
+      "id": "6c5f13407fda",
+      "title": "Castor Oil Ingestion and Balloon Catheter for Labor Induction in Nulliparous",
+      "summary": "The goal of this randomized controlled trial is to examine the efficacy of combining castor oil ingestion with extra-amniotic single balloon catheter for cervical ripening on time from induction to delivery in nulliparous women.\nThe main question it aims to answer are:\nDoes the addition of the use of castor oil to extra-amniotic single balloon reduce the time until birth? Does the addition of the…",
+      "url": "https://clinicaltrials.gov/study/NCT06325007",
       "source": "ct-israel-healthy",
       "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
       "kind": "clinical",
@@ -804,14 +841,15 @@
       "scope": "israel",
       "eligibility": {
         "gender": "female",
-        "ageMin": null,
-        "ageMax": null,
+        "ageMin": 18,
+        "ageMax": 60,
         "requires": [
           "pregnant"
         ],
         "countryOnly": null,
         "notes": [
-          "נשים בלבד"
+          "נשים בלבד",
+          "גיל 18–60"
         ]
       },
       "formType": "other",
@@ -820,90 +858,12 @@
       "tags": [
         "מתנדבים בריאים",
         "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Holy Family hospital, Nazareth",
         "Holy Family Hospital",
-        "NCT06580327"
+        "NCT06325007"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "485f4232e773",
-      "title": "PIEB Compared With CEI on Breakthrough Pain in Nulliparous Women",
-      "summary": "The goal of this randomized controlled trial is to examine the impact of programmed intermittent bolus epidural analgesia technique on the incidence of breakthrough pain during labor in nulliparous women compared to continuous epidural infusion.\nNulliparous women will randomly be divided during labor into two groups; study group will receive mix of Bupivacaine and fentanyl once (bolus) every 60…",
-      "url": "https://clinicaltrials.gov/study/NCT06494280",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Nazareth",
-      "scope": "israel",
-      "eligibility": {
-        "gender": "female",
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "נשים בלבד"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Holy Family Hospital",
-        "NCT06494280"
-      ],
-      "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "2d4ffcc71d2e",
-      "title": "Evaluating the Safety and Clinical Efficacy of the BAIBYS™ System in Intracytoplasmic Sperm Injection (ICSI)",
-      "summary": "This study looks at an investigational automated, artificial intelligence (AI)-based sperm selection technology called the BAIBYS™ System. We want to see how it compares to current methods in terms of efficiency and effectiveness in producing high-quality Embryos, which can lead to successful pregnancies and healthy babies.\nInfertility impacts about 15% of couples globally, with male issues…",
-      "url": "https://clinicaltrials.gov/study/NCT06990906",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel Aviv",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 21,
-        "ageMax": 42,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "הריון / לאחר לידה",
-          "גיל 21–42"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Assuta Medical Center",
-        "NCT06990906"
-      ],
-      "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -945,7 +905,84 @@
         "NCT07763990"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "2d4ffcc71d2e",
+      "title": "Evaluating the Safety and Clinical Efficacy of the BAIBYS™ System in Intracytoplasmic Sperm Injection (ICSI)",
+      "summary": "This study looks at an investigational automated, artificial intelligence (AI)-based sperm selection technology called the BAIBYS™ System. We want to see how it compares to current methods in terms of efficiency and effectiveness in producing high-quality Embryos, which can lead to successful pregnancies and healthy babies.\nInfertility impacts about 15% of couples globally, with male issues…",
+      "url": "https://clinicaltrials.gov/study/NCT06990906",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel Aviv",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 21,
+        "ageMax": 42,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "הריון / לאחר לידה",
+          "גיל 21–42"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Assuta Medical Center",
+        "NCT06990906"
+      ],
+      "firstSeen": "2026-11-27T18:50:37.082Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "86cf8057c279",
+      "title": "Determination of Physical Parameters Relevant to Ophthalmic Lasers",
+      "summary": "The use of lasers in medicine in general, and diagnosis and treatment in ophthalmology in particular, increased significantly. Making retinal surgery using lasers have become increasingly common. The goal: to diagnose eye diseases safely",
+      "url": "https://clinicaltrials.gov/study/NCT02023073",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel HaShomer",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 40,
+        "requires": [],
+        "countryOnly": null,
+        "notes": [
+          "גיל 18–40"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-25T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Goldschleger Eye Research Institute, Sheba Medical Center,",
+        "NCT02023073"
+      ],
+      "firstSeen": "2026-11-25T22:24:45.787Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -985,7 +1022,44 @@
         "NCT03304314"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "545767d2e1e1",
+      "title": "Portable VR-based Chromatic Pupilloperimeter for Diagnosis and Monitoring of Traumatic Brain Injury",
+      "summary": "Accurate and non-invasive methods for objectively identifying and monitoring head injuries (such as a concussion) are still an unmet need. It is known that pupil constriction in response to light stimuli can reflect changes in neural activity in the brain and is associated with sleep disturbances.\nThe investigators aim to examine the feasibility of using virtual reality goggles for monitoring…",
+      "url": "https://clinicaltrials.gov/study/NCT07474987",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel HaShomer",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 67,
+        "requires": [],
+        "countryOnly": null,
+        "notes": [
+          "גיל 18–67"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-11-25T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Sheba Medical Center",
+        "NCT07474987"
+      ],
+      "firstSeen": "2026-11-25T22:24:45.787Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1026,81 +1100,7 @@
         "NCT07958977"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "86cf8057c279",
-      "title": "Determination of Physical Parameters Relevant to Ophthalmic Lasers",
-      "summary": "The use of lasers in medicine in general, and diagnosis and treatment in ophthalmology in particular, increased significantly. Making retinal surgery using lasers have become increasingly common. The goal: to diagnose eye diseases safely",
-      "url": "https://clinicaltrials.gov/study/NCT02023073",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel HaShomer",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 40,
-        "requires": [],
-        "countryOnly": null,
-        "notes": [
-          "גיל 18–40"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Goldschleger Eye Research Institute, Sheba Medical Center,",
-        "NCT02023073"
-      ],
-      "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "545767d2e1e1",
-      "title": "Portable VR-based Chromatic Pupilloperimeter for Diagnosis and Monitoring of Traumatic Brain Injury",
-      "summary": "Accurate and non-invasive methods for objectively identifying and monitoring head injuries (such as a concussion) are still an unmet need. It is known that pupil constriction in response to light stimuli can reflect changes in neural activity in the brain and is associated with sleep disturbances.\nThe investigators aim to examine the feasibility of using virtual reality goggles for monitoring…",
-      "url": "https://clinicaltrials.gov/study/NCT07474987",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel HaShomer",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 67,
-        "requires": [],
-        "countryOnly": null,
-        "notes": [
-          "גיל 18–67"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Sheba Medical Center",
-        "NCT07474987"
-      ],
-      "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1141,7 +1141,7 @@
         "NCT07957963"
       ],
       "firstSeen": "2026-11-24T17:29:48.219Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1178,7 +1178,7 @@
         "NCT02030366"
       ],
       "firstSeen": "2026-11-23T21:12:59.354Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1218,7 +1218,7 @@
         "NCT04970056"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1263,7 +1263,7 @@
         "NCT00231400"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1300,7 +1300,7 @@
         "NCT07879040"
       ],
       "firstSeen": "2026-10-16T12:17:25.782Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1340,7 +1340,7 @@
         "NCT05735704"
       ],
       "firstSeen": "2026-10-15T13:19:38.632Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1379,7 +1379,7 @@
         "NCT05024188"
       ],
       "firstSeen": "2026-10-13T15:52:24.312Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1418,7 +1418,7 @@
         "NCT07868861"
       ],
       "firstSeen": "2026-10-09T16:06:06.963Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1458,7 +1458,46 @@
         "NCT03762512"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "ae8f8202bdd5",
+      "title": "Family Patterns in Resting Metabolic Rate Between Parents and Adult Children",
+      "summary": "This study examines whether resting metabolic rate (RMR)-the amount of energy the body uses at rest-is similar between biological parents and their adult children (aged 18 years and older). RMR is the largest component of daily energy expenditure and plays an important role in body weight regulation and overall metabolic health.\nParticipants from the same family will undergo a single testing…",
+      "url": "https://clinicaltrials.gov/study/NCT07594613",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Tel Aviv",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 60,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 18–60"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-10-08T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Sylvan Adams Sport Science Institute",
+        "NCT07594613"
+      ],
+      "firstSeen": "2026-10-08T16:22:58.485Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1498,46 +1537,7 @@
         "NCT07628764"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "ae8f8202bdd5",
-      "title": "Family Patterns in Resting Metabolic Rate Between Parents and Adult Children",
-      "summary": "This study examines whether resting metabolic rate (RMR)-the amount of energy the body uses at rest-is similar between biological parents and their adult children (aged 18 years and older). RMR is the largest component of daily energy expenditure and plays an important role in body weight regulation and overall metabolic health.\nParticipants from the same family will undergo a single testing…",
-      "url": "https://clinicaltrials.gov/study/NCT07594613",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Tel Aviv",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 60,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "גיל 18–60"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-10-08T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Sylvan Adams Sport Science Institute",
-        "NCT07594613"
-      ],
-      "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1577,7 +1577,7 @@
         "NCT05224726"
       ],
       "firstSeen": "2026-09-30T13:35:29.841Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1619,7 +1619,7 @@
         "NCT07759895"
       ],
       "firstSeen": "2026-09-29T15:41:16.519Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1660,7 +1660,7 @@
         "NCT07703917"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1698,7 +1698,7 @@
         "NCT05963711"
       ],
       "firstSeen": "2026-09-23T16:47:04.703Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1735,7 +1735,7 @@
         "NCT05923944"
       ],
       "firstSeen": "2026-09-18T14:56:04.911Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1775,7 +1775,7 @@
         "NCT06849037"
       ],
       "firstSeen": "2026-09-15T13:27:03.422Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1814,46 +1814,7 @@
         "NCT06494826"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "ba888ca9b767",
-      "title": "Ultra-Processing and Nutritional Quality: Glycemic Response, Appetite, Dietary Energy Intake, and Eating Rate",
-      "summary": "The UPGRADE Study will examine how food-processing level and nutritional quality affect energy intake, eating rate, satiety, and glycemic response. In a randomized-order crossover design, each participant will consume three laboratory test meals: low processing/high nutritional quality, high processing/high nutritional quality, and high processing/low nutritional quality. Food intake and eating…",
-      "url": "https://clinicaltrials.gov/study/NCT07808892",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Ariel",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 39,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "גיל 18–39"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-09-09T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Ariel University",
-        "NCT07808892"
-      ],
-      "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1896,7 +1857,46 @@
         "NCT07808983"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "ba888ca9b767",
+      "title": "Ultra-Processing and Nutritional Quality: Glycemic Response, Appetite, Dietary Energy Intake, and Eating Rate",
+      "summary": "The UPGRADE Study will examine how food-processing level and nutritional quality affect energy intake, eating rate, satiety, and glycemic response. In a randomized-order crossover design, each participant will consume three laboratory test meals: low processing/high nutritional quality, high processing/high nutritional quality, and high processing/low nutritional quality. Food intake and eating…",
+      "url": "https://clinicaltrials.gov/study/NCT07808892",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Ariel",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 39,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 18–39"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-09-09T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Ariel University",
+        "NCT07808892"
+      ],
+      "firstSeen": "2026-09-09T14:27:06.867Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1935,7 +1935,7 @@
         "NCT07725237"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -1976,7 +1976,7 @@
         "NCT06049784"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2016,47 +2016,7 @@
         "NCT03626844"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "7f1e2989e948",
-      "title": "The Role of Microbiome in Recurrent Obesity Before and After Antibiotic/Placebo Treatment",
-      "summary": "This past century witnessed a significant increase in the prevalence of obesity. Successful weight loss maintenance is defined as losing at least 10% of the initial body weight and maintaining it for at least one year. However, keeping a low body weight is rarely maintained, as 80% of people who lost 10% of their body weight will return to their initial weight within a year. Although there is no…",
-      "url": "https://clinicaltrials.gov/study/NCT06681246",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Rehovot",
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": 18,
-        "ageMax": 65,
-        "requires": [
-          "pregnant"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "גיל 10+",
-          "גיל 18–65"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-08-11T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Weizmann Institute of Science",
-        "NCT06681246"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2098,7 +2058,47 @@
         "NCT05837884"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "7f1e2989e948",
+      "title": "The Role of Microbiome in Recurrent Obesity Before and After Antibiotic/Placebo Treatment",
+      "summary": "This past century witnessed a significant increase in the prevalence of obesity. Successful weight loss maintenance is defined as losing at least 10% of the initial body weight and maintaining it for at least one year. However, keeping a low body weight is rarely maintained, as 80% of people who lost 10% of their body weight will return to their initial weight within a year. Although there is no…",
+      "url": "https://clinicaltrials.gov/study/NCT06681246",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Rehovot",
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": 18,
+        "ageMax": 65,
+        "requires": [
+          "pregnant"
+        ],
+        "countryOnly": null,
+        "notes": [
+          "גיל 10+",
+          "גיל 18–65"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-08-11T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Weizmann Institute of Science",
+        "NCT06681246"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2137,7 +2137,7 @@
         "NCT04477785"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2180,7 +2180,7 @@
         "NCT07714902"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2224,7 +2224,7 @@
         "NCT06235749"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2266,7 +2266,7 @@
         "NCT07362992"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2305,7 +2305,7 @@
         "NCT07311395"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2346,7 +2346,45 @@
         "NCT06963047"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
+      "stale": false
+    },
+    {
+      "id": "f8061538ec4c",
+      "title": "GnRH for Luteal Support - Mechanism of Action",
+      "summary": "This prospective observational study will include women undergoing IVF treatment with a GnRH antagonist protocol and fresh embryo transfer at the IVF unit of Shaare Zedek Medical Center. Patients will undergo controlled ovarian stimulation followed by ovulation triggering with hCG, GnRH agonist, or dual trigger according to OHSS risk. After oocyte retrieval and fertilization by IVF/ICSI, embryos…",
+      "url": "https://clinicaltrials.gov/study/NCT07620067",
+      "source": "ct-israel-healthy",
+      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
+      "kind": "clinical",
+      "mode": "in-person",
+      "language": "en",
+      "reward": null,
+      "paymentConfirmed": false,
+      "location": "Jerusalem",
+      "scope": "israel",
+      "eligibility": {
+        "gender": "female",
+        "ageMin": 18,
+        "ageMax": 45,
+        "requires": [],
+        "countryOnly": null,
+        "notes": [
+          "נשים בלבד",
+          "גיל 18–45"
+        ]
+      },
+      "formType": "other",
+      "autofill": false,
+      "postedAt": "2026-06-02T00:00:00.000Z",
+      "tags": [
+        "מתנדבים בריאים",
+        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
+        "Shaare Zedek Medical Center",
+        "NCT07620067"
+      ],
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2385,45 +2423,7 @@
         "NCT07620002"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
-      "stale": false
-    },
-    {
-      "id": "f8061538ec4c",
-      "title": "GnRH for Luteal Support - Mechanism of Action",
-      "summary": "This prospective observational study will include women undergoing IVF treatment with a GnRH antagonist protocol and fresh embryo transfer at the IVF unit of Shaare Zedek Medical Center. Patients will undergo controlled ovarian stimulation followed by ovulation triggering with hCG, GnRH agonist, or dual trigger according to OHSS risk. After oocyte retrieval and fertilization by IVF/ICSI, embryos…",
-      "url": "https://clinicaltrials.gov/study/NCT07620067",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Jerusalem",
-      "scope": "israel",
-      "eligibility": {
-        "gender": "female",
-        "ageMin": 18,
-        "ageMax": 45,
-        "requires": [],
-        "countryOnly": null,
-        "notes": [
-          "נשים בלבד",
-          "גיל 18–45"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-06-02T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Shaare Zedek Medical Center",
-        "NCT07620067"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2462,7 +2462,7 @@
         "NCT07495865"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2502,7 +2502,7 @@
         "NCT07430358"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2540,7 +2540,7 @@
         "NCT05325736"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2577,7 +2577,7 @@
         "NCT07596576"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2623,7 +2623,7 @@
         "NCT06764693"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2662,7 +2662,7 @@
         "NCT07321171"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2699,7 +2699,7 @@
         "NCT06605079"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-11T03:16:52.954Z",
+      "lastSeen": "2026-12-11T20:42:24.325Z",
       "stale": false
     },
     {
@@ -2742,48 +2742,6 @@
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
       "lastSeen": "2026-12-10T09:24:09.531Z",
-      "stale": true
-    },
-    {
-      "id": "480aa1cf8d95",
-      "title": "Identification of Breast Cancer in Breath Samples Using Trained Detection Dogs",
-      "summary": "The goal of this study is to find out whether a system that uses trained detection dogs and artificial intelligence (AI) can identify breast cancer from a person's breath. Women who are scheduled to have routine breast cancer screening, such as a mammogram, ultrasound, or a biopsy for a possible cancer, will be invited to take part. Participants will be asked to breathe into a surgical mask to…",
-      "url": "https://clinicaltrials.gov/study/NCT07038785",
-      "source": "ct-israel-healthy",
-      "sourceLabel": "ClinicalTrials.gov – ישראל, מתנדבים בריאים",
-      "kind": "clinical",
-      "mode": "in-person",
-      "language": "en",
-      "reward": null,
-      "paymentConfirmed": false,
-      "location": "Haifa, Ramat Gan, Tel Aviv",
-      "scope": "israel",
-      "eligibility": {
-        "gender": "female",
-        "ageMin": 18,
-        "ageMax": null,
-        "requires": [
-          "patients"
-        ],
-        "countryOnly": null,
-        "notes": [
-          "נשים בלבד",
-          "אבחנה רפואית",
-          "גיל 18+"
-        ]
-      },
-      "formType": "other",
-      "autofill": false,
-      "postedAt": "2026-05-15T00:00:00.000Z",
-      "tags": [
-        "מתנדבים בריאים",
-        "תשלום/החזר הוצאות – לברר מול המרכז הרפואי",
-        "Rambam Health Care Campus",
-        "Sheba Medical Center",
-        "NCT07038785"
-      ],
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-09T05:32:41.828Z",
       "stale": true
     }
   ]
