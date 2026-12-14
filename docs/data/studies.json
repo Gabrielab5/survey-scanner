@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T17:24:46.787Z",
-  "nextUpdateHint": "2026-12-13T18:24:46.787Z",
+  "generatedAt": "2026-12-14T07:41:19.811Z",
+  "nextUpdateHint": "2026-12-14T08:41:19.811Z",
   "counts": {
     "total": 65,
     "paid": 9,
@@ -22,7 +22,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 2747
+      "ms": 2698
     },
     {
       "id": "reddit-israel",
@@ -31,7 +31,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 17651
+      "ms": 33315
     },
     {
       "id": "reddit-telaviv",
@@ -40,7 +40,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 48545
+      "ms": 47890
     },
     {
       "id": "reddit-academic-psych",
@@ -49,7 +49,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 79437
+      "ms": 78480
     },
     {
       "id": "ct-israel-paid",
@@ -58,7 +58,7 @@
       "status": "ok",
       "error": null,
       "count": 4,
-      "ms": 2780
+      "ms": 2739
     },
     {
       "id": "ct-israel-healthy",
@@ -67,7 +67,7 @@
       "status": "ok",
       "error": null,
       "count": 50,
-      "ms": 5451
+      "ms": 5327
     },
     {
       "id": "manual",
@@ -76,141 +76,10 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 119
+      "ms": 122
     }
   ],
   "items": [
-    {
-      "id": "panel-prolific",
-      "title": "Prolific",
-      "summary": "פלטפורמה בינלאומית למחקר אקדמי. פתוחה לתושבי ישראל, משלמת בשעון (מינימום מוצהר לשעה) ישירות ל-PayPal.",
-      "url": "https://www.prolific.com/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "panel",
-      "mode": "online",
-      "language": "he",
-      "reward": {
-        "type": "cash",
-        "currency": "GBP",
-        "amount": 6,
-        "amountMax": null,
-        "raw": "£6"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": "IL",
-        "notes": [
-          "תושבי ישראל"
-        ]
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.796Z",
-      "tags": [
-        "אקדמי",
-        "בינלאומי",
-        "PayPal"
-      ],
-      "evergreen": true,
-      "titleEn": "Prolific",
-      "rewardNote": "£6–£12 לשעה בממוצע",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
-      "stale": false
-    },
-    {
-      "id": "panel-huji-pool",
-      "title": "מאגר הנבדקים – האוניברסיטה העברית",
-      "summary": "מאגר נבדקים של האוניברסיטה העברית (Sona). ניסויים בפסיכולוגיה/כלכלה התנהגותית, חלקם בתשלום מזומן וחלקם בקרדיט אקדמי.",
-      "url": "https://huji.sona-systems.com/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "lab",
-      "mode": "in-person",
-      "language": "he",
-      "reward": {
-        "type": "cash",
-        "currency": "ILS",
-        "amount": 40,
-        "amountMax": 80,
-        "raw": "40–80 ₪"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.796Z",
-      "tags": [
-        "ירושלים",
-        "מעבדה",
-        "Sona"
-      ],
-      "evergreen": true,
-      "titleEn": "Hebrew University participant pool",
-      "rewardNote": "כ-40–80 ₪ לשעה בניסויי מעבדה",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
-      "stale": false
-    },
-    {
-      "id": "panel-tau-pool",
-      "title": "מאגר הנבדקים – אוניברסיטת תל אביב",
-      "summary": "מערכת Sona של הפקולטה למדעי החברה בתל אביב: הרשמה לניסויים מקוונים ובמעבדה.",
-      "url": "https://tau-social.sona-systems.com/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "lab",
-      "mode": "hybrid",
-      "language": "he",
-      "reward": {
-        "type": "unspecified",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "תשלום (סכום לא צוין)"
-      },
-      "paymentConfirmed": false,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.796Z",
-      "tags": [
-        "תל אביב",
-        "מעבדה",
-        "Sona"
-      ],
-      "evergreen": true,
-      "titleEn": "Tel Aviv University participant pool",
-      "rewardNote": "תשלום או קרדיט, לפי הניסוי",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
-      "stale": false
-    },
     {
       "id": "panel-technion-lab",
       "title": "המעבדה לכלכלה התנהגותית – הטכניון",
@@ -241,7 +110,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.796Z",
+      "postedAt": "2026-12-14T07:41:19.820Z",
       "tags": [
         "חיפה",
         "מעבדה"
@@ -250,7 +119,7 @@
       "titleEn": "Technion behavioral lab",
       "rewardNote": "מזומן, לרוב 30–100 ₪ למפגש",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -283,7 +152,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.796Z",
+      "postedAt": "2026-12-14T07:41:19.820Z",
       "tags": [
         "באר שבע",
         "מעבדה"
@@ -292,7 +161,7 @@
       "titleEn": "Ben-Gurion University psychology experiments",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -325,7 +194,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.796Z",
+      "postedAt": "2026-12-14T07:41:19.820Z",
       "tags": [
         "הרצליה",
         "מעבדה"
@@ -334,7 +203,7 @@
       "titleEn": "Reichman University labs",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -367,7 +236,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.795Z",
+      "postedAt": "2026-12-14T07:41:19.819Z",
       "tags": [
         "מחקרי שוק",
         "נקודות"
@@ -376,7 +245,7 @@
       "titleEn": "Panel4All",
       "rewardNote": "נקודות → שוברים/העברה כספית",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -409,7 +278,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.795Z",
+      "postedAt": "2026-12-14T07:41:19.819Z",
       "tags": [
         "דעת קהל",
         "מחקרי שוק"
@@ -418,7 +287,7 @@
       "titleEn": "iPanel",
       "rewardNote": "נקודות → שוברים/מזומן",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -451,7 +320,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.795Z",
+      "postedAt": "2026-12-14T07:41:19.819Z",
       "tags": [
         "צרכנות"
       ],
@@ -459,7 +328,7 @@
       "titleEn": "Sekernet",
       "rewardNote": "נקודות/שוברים",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -492,7 +361,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.795Z",
+      "postedAt": "2026-12-14T07:41:19.819Z",
       "tags": [
         "בינלאומי",
         "שוברים"
@@ -501,7 +370,138 @@
       "titleEn": "Toluna Israel",
       "rewardNote": "נקודות → שוברי מתנה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
+      "stale": false
+    },
+    {
+      "id": "panel-prolific",
+      "title": "Prolific",
+      "summary": "פלטפורמה בינלאומית למחקר אקדמי. פתוחה לתושבי ישראל, משלמת בשעון (מינימום מוצהר לשעה) ישירות ל-PayPal.",
+      "url": "https://www.prolific.com/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "panel",
+      "mode": "online",
+      "language": "he",
+      "reward": {
+        "type": "cash",
+        "currency": "GBP",
+        "amount": 6,
+        "amountMax": null,
+        "raw": "£6"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": "IL",
+        "notes": [
+          "תושבי ישראל"
+        ]
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-14T07:41:19.819Z",
+      "tags": [
+        "אקדמי",
+        "בינלאומי",
+        "PayPal"
+      ],
+      "evergreen": true,
+      "titleEn": "Prolific",
+      "rewardNote": "£6–£12 לשעה בממוצע",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
+      "stale": false
+    },
+    {
+      "id": "panel-huji-pool",
+      "title": "מאגר הנבדקים – האוניברסיטה העברית",
+      "summary": "מאגר נבדקים של האוניברסיטה העברית (Sona). ניסויים בפסיכולוגיה/כלכלה התנהגותית, חלקם בתשלום מזומן וחלקם בקרדיט אקדמי.",
+      "url": "https://huji.sona-systems.com/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "lab",
+      "mode": "in-person",
+      "language": "he",
+      "reward": {
+        "type": "cash",
+        "currency": "ILS",
+        "amount": 40,
+        "amountMax": 80,
+        "raw": "40–80 ₪"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-14T07:41:19.819Z",
+      "tags": [
+        "ירושלים",
+        "מעבדה",
+        "Sona"
+      ],
+      "evergreen": true,
+      "titleEn": "Hebrew University participant pool",
+      "rewardNote": "כ-40–80 ₪ לשעה בניסויי מעבדה",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
+      "stale": false
+    },
+    {
+      "id": "panel-tau-pool",
+      "title": "מאגר הנבדקים – אוניברסיטת תל אביב",
+      "summary": "מערכת Sona של הפקולטה למדעי החברה בתל אביב: הרשמה לניסויים מקוונים ובמעבדה.",
+      "url": "https://tau-social.sona-systems.com/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "lab",
+      "mode": "hybrid",
+      "language": "he",
+      "reward": {
+        "type": "unspecified",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "תשלום (סכום לא צוין)"
+      },
+      "paymentConfirmed": false,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-14T07:41:19.819Z",
+      "tags": [
+        "תל אביב",
+        "מעבדה",
+        "Sona"
+      ],
+      "evergreen": true,
+      "titleEn": "Tel Aviv University participant pool",
+      "rewardNote": "תשלום או קרדיט, לפי הניסוי",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-13T17:24:46.793Z",
+      "postedAt": "2026-12-14T07:41:19.817Z",
       "tags": [
         "אקדמי",
         "סקרים מקוונים",
@@ -544,7 +544,7 @@
       "titleEn": "Midgam Project",
       "rewardNote": "כ-10–60 ₪ לסקר (לפי אורך)",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -583,7 +583,7 @@
         "NCT07057986"
       ],
       "firstSeen": "2026-12-09T20:37:04.881Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -624,7 +624,7 @@
         "NCT07831213"
       ],
       "firstSeen": "2026-12-08T20:15:21.052Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -665,7 +665,7 @@
         "NCT07962968"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -703,7 +703,7 @@
         "NCT03334708"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -742,7 +742,7 @@
         "NCT06580327"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -781,7 +781,7 @@
         "NCT06494280"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -822,7 +822,7 @@
         "NCT07950579"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -863,7 +863,7 @@
         "NCT06325007"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -905,7 +905,7 @@
         "NCT07763990"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -945,7 +945,7 @@
         "NCT06990906"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -982,7 +982,7 @@
         "NCT02023073"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1022,7 +1022,7 @@
         "NCT03304314"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1059,7 +1059,7 @@
         "NCT07474987"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1100,7 +1100,7 @@
         "NCT07958977"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1141,7 +1141,7 @@
         "NCT07957963"
       ],
       "firstSeen": "2026-11-24T17:29:48.219Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1178,7 +1178,7 @@
         "NCT02030366"
       ],
       "firstSeen": "2026-11-23T21:12:59.354Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1218,7 +1218,7 @@
         "NCT04970056"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1263,7 +1263,7 @@
         "NCT00231400"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1300,7 +1300,7 @@
         "NCT07879040"
       ],
       "firstSeen": "2026-10-16T12:17:25.782Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1340,7 +1340,7 @@
         "NCT05735704"
       ],
       "firstSeen": "2026-10-15T13:19:38.632Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1379,7 +1379,7 @@
         "NCT05024188"
       ],
       "firstSeen": "2026-10-13T15:52:24.312Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1418,7 +1418,7 @@
         "NCT07868861"
       ],
       "firstSeen": "2026-10-09T16:06:06.963Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1458,7 +1458,7 @@
         "NCT03762512"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1497,7 +1497,7 @@
         "NCT07594613"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1537,7 +1537,7 @@
         "NCT07628764"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1577,7 +1577,7 @@
         "NCT05224726"
       ],
       "firstSeen": "2026-09-30T13:35:29.841Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1619,7 +1619,7 @@
         "NCT07759895"
       ],
       "firstSeen": "2026-09-29T15:41:16.519Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1660,7 +1660,7 @@
         "NCT07703917"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1698,7 +1698,7 @@
         "NCT05963711"
       ],
       "firstSeen": "2026-09-23T16:47:04.703Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1735,7 +1735,7 @@
         "NCT05923944"
       ],
       "firstSeen": "2026-09-18T14:56:04.911Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1775,7 +1775,7 @@
         "NCT06849037"
       ],
       "firstSeen": "2026-09-15T13:27:03.422Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1814,7 +1814,7 @@
         "NCT06494826"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1857,7 +1857,7 @@
         "NCT07808983"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1896,7 +1896,7 @@
         "NCT07808892"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1935,7 +1935,7 @@
         "NCT07725237"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -1976,7 +1976,7 @@
         "NCT06049784"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2016,7 +2016,7 @@
         "NCT03626844"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2058,7 +2058,7 @@
         "NCT05837884"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2098,7 +2098,7 @@
         "NCT06681246"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2137,7 +2137,7 @@
         "NCT04477785"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2180,7 +2180,7 @@
         "NCT07714902"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2224,7 +2224,7 @@
         "NCT06235749"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2266,7 +2266,7 @@
         "NCT07362992"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2305,7 +2305,7 @@
         "NCT07311395"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2346,7 +2346,7 @@
         "NCT06963047"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2384,7 +2384,7 @@
         "NCT07620067"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2423,7 +2423,7 @@
         "NCT07620002"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2462,7 +2462,7 @@
         "NCT07495865"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2502,7 +2502,7 @@
         "NCT07430358"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2540,7 +2540,7 @@
         "NCT05325736"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2577,7 +2577,7 @@
         "NCT07596576"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2623,7 +2623,7 @@
         "NCT06764693"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2662,7 +2662,7 @@
         "NCT07321171"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     },
     {
@@ -2699,7 +2699,7 @@
         "NCT06605079"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-13T17:24:46.787Z",
+      "lastSeen": "2026-12-14T07:41:19.811Z",
       "stale": false
     }
   ]
