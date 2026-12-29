@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:53:47.582Z",
-  "nextUpdateHint": "2026-12-28T19:53:47.582Z",
+  "generatedAt": "2026-12-29T02:18:32.466Z",
+  "nextUpdateHint": "2026-12-29T03:18:32.466Z",
   "counts": {
     "total": 66,
     "paid": 9,
@@ -22,7 +22,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 2673
+      "ms": 2667
     },
     {
       "id": "reddit-israel",
@@ -31,7 +31,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 17476
+      "ms": 33515
     },
     {
       "id": "reddit-telaviv",
@@ -40,7 +40,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 48390
+      "ms": 64388
     },
     {
       "id": "reddit-academic-psych",
@@ -49,7 +49,7 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 79321
+      "ms": 95261
     },
     {
       "id": "ct-israel-paid",
@@ -58,7 +58,7 @@
       "status": "ok",
       "error": null,
       "count": 4,
-      "ms": 2688
+      "ms": 2726
     },
     {
       "id": "ct-israel-healthy",
@@ -67,7 +67,7 @@
       "status": "ok",
       "error": null,
       "count": 49,
-      "ms": 5380
+      "ms": 5400
     },
     {
       "id": "manual",
@@ -76,95 +76,10 @@
       "status": "empty",
       "error": null,
       "count": 0,
-      "ms": 37
+      "ms": 48
     }
   ],
   "items": [
-    {
-      "id": "panel-tau-pool",
-      "title": "מאגר הנבדקים – אוניברסיטת תל אביב",
-      "summary": "מערכת Sona של הפקולטה למדעי החברה בתל אביב: הרשמה לניסויים מקוונים ובמעבדה.",
-      "url": "https://tau-social.sona-systems.com/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "lab",
-      "mode": "hybrid",
-      "language": "he",
-      "reward": {
-        "type": "unspecified",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "תשלום (סכום לא צוין)"
-      },
-      "paymentConfirmed": false,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.592Z",
-      "tags": [
-        "תל אביב",
-        "מעבדה",
-        "Sona"
-      ],
-      "evergreen": true,
-      "titleEn": "Tel Aviv University participant pool",
-      "rewardNote": "תשלום או קרדיט, לפי הניסוי",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
-      "stale": false
-    },
-    {
-      "id": "panel-technion-lab",
-      "title": "המעבדה לכלכלה התנהגותית – הטכניון",
-      "summary": "ניסויי החלטות וכלכלה התנהגותית בטכניון. ההשתתפות בתשלום, לרוב תלוי-ביצועים.",
-      "url": "https://ie.technion.ac.il/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "lab",
-      "mode": "in-person",
-      "language": "he",
-      "reward": {
-        "type": "cash",
-        "currency": "ILS",
-        "amount": 30,
-        "amountMax": 100,
-        "raw": "30–100 ₪"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.592Z",
-      "tags": [
-        "חיפה",
-        "מעבדה"
-      ],
-      "evergreen": true,
-      "titleEn": "Technion behavioral lab",
-      "rewardNote": "מזומן, לרוב 30–100 ₪ למפגש",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
-      "stale": false
-    },
     {
       "id": "panel-bgu-psych",
       "title": "ניסויים במחלקה לפסיכולוגיה – אוניברסיטת בן-גוריון",
@@ -195,7 +110,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.592Z",
+      "postedAt": "2026-12-29T02:18:32.478Z",
       "tags": [
         "באר שבע",
         "מעבדה"
@@ -204,7 +119,7 @@
       "titleEn": "Ben-Gurion University psychology experiments",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -237,7 +152,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.592Z",
+      "postedAt": "2026-12-29T02:18:32.478Z",
       "tags": [
         "הרצליה",
         "מעבדה"
@@ -246,174 +161,7 @@
       "titleEn": "Reichman University labs",
       "rewardNote": "לפי הניסוי",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
-      "stale": false
-    },
-    {
-      "id": "panel-panel4all",
-      "title": "פאנל פור אול",
-      "summary": "פאנל סקרים ישראלי ותיק. צוברים נקודות על כל סקר וממירים לשוברים/כסף.",
-      "url": "https://www.panel4all.co.il/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "panel",
-      "mode": "online",
-      "language": "he",
-      "reward": {
-        "type": "voucher",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "שובר / כרטיס מתנה"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.591Z",
-      "tags": [
-        "מחקרי שוק",
-        "נקודות"
-      ],
-      "evergreen": true,
-      "titleEn": "Panel4All",
-      "rewardNote": "נקודות → שוברים/העברה כספית",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
-      "stale": false
-    },
-    {
-      "id": "panel-ipanel",
-      "title": "iPanel",
-      "summary": "אחד מפאנלי האינטרנט הגדולים בישראל. סקרי דעת קהל ומחקרי שוק בתשלום, לעיתים גם קבוצות מיקוד.",
-      "url": "https://www.ipanel.co.il/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "panel",
-      "mode": "online",
-      "language": "he",
-      "reward": {
-        "type": "voucher",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "שובר / כרטיס מתנה"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.591Z",
-      "tags": [
-        "דעת קהל",
-        "מחקרי שוק"
-      ],
-      "evergreen": true,
-      "titleEn": "iPanel",
-      "rewardNote": "נקודות → שוברים/מזומן",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
-      "stale": false
-    },
-    {
-      "id": "panel-sekernet",
-      "title": "סקרנט",
-      "summary": "פאנל סקרים בתשלום בעברית, כולל סקרים קצרים וסקרי צרכנות.",
-      "url": "https://www.sekernet.co.il/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "panel",
-      "mode": "online",
-      "language": "he",
-      "reward": {
-        "type": "voucher",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "שובר / כרטיס מתנה"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.591Z",
-      "tags": [
-        "צרכנות"
-      ],
-      "evergreen": true,
-      "titleEn": "Sekernet",
-      "rewardNote": "נקודות/שוברים",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
-      "stale": false
-    },
-    {
-      "id": "panel-toluna-il",
-      "title": "Toluna ישראל",
-      "summary": "קהילת סקרים בינלאומית עם פאנל ישראלי. נקודות לכל סקר, המרה לשוברי מתנה.",
-      "url": "https://il.toluna.com/",
-      "source": "registry",
-      "sourceLabel": "רשימת פאנלים קבועים",
-      "kind": "panel",
-      "mode": "online",
-      "language": "he",
-      "reward": {
-        "type": "voucher",
-        "currency": null,
-        "amount": null,
-        "amountMax": null,
-        "raw": "שובר / כרטיס מתנה"
-      },
-      "paymentConfirmed": true,
-      "location": null,
-      "scope": "israel",
-      "eligibility": {
-        "gender": null,
-        "ageMin": null,
-        "ageMax": null,
-        "requires": [],
-        "countryOnly": null,
-        "notes": []
-      },
-      "formType": "portal",
-      "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.591Z",
-      "tags": [
-        "בינלאומי",
-        "שוברים"
-      ],
-      "evergreen": true,
-      "titleEn": "Toluna Israel",
-      "rewardNote": "נקודות → שוברי מתנה",
-      "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -448,7 +196,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.591Z",
+      "postedAt": "2026-12-29T02:18:32.477Z",
       "tags": [
         "אקדמי",
         "בינלאומי",
@@ -458,7 +206,7 @@
       "titleEn": "Prolific",
       "rewardNote": "£6–£12 לשעה בממוצע",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -491,7 +239,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.591Z",
+      "postedAt": "2026-12-29T02:18:32.477Z",
       "tags": [
         "ירושלים",
         "מעבדה",
@@ -501,7 +249,259 @@
       "titleEn": "Hebrew University participant pool",
       "rewardNote": "כ-40–80 ₪ לשעה בניסויי מעבדה",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
+      "stale": false
+    },
+    {
+      "id": "panel-tau-pool",
+      "title": "מאגר הנבדקים – אוניברסיטת תל אביב",
+      "summary": "מערכת Sona של הפקולטה למדעי החברה בתל אביב: הרשמה לניסויים מקוונים ובמעבדה.",
+      "url": "https://tau-social.sona-systems.com/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "lab",
+      "mode": "hybrid",
+      "language": "he",
+      "reward": {
+        "type": "unspecified",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "תשלום (סכום לא צוין)"
+      },
+      "paymentConfirmed": false,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-29T02:18:32.477Z",
+      "tags": [
+        "תל אביב",
+        "מעבדה",
+        "Sona"
+      ],
+      "evergreen": true,
+      "titleEn": "Tel Aviv University participant pool",
+      "rewardNote": "תשלום או קרדיט, לפי הניסוי",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
+      "stale": false
+    },
+    {
+      "id": "panel-technion-lab",
+      "title": "המעבדה לכלכלה התנהגותית – הטכניון",
+      "summary": "ניסויי החלטות וכלכלה התנהגותית בטכניון. ההשתתפות בתשלום, לרוב תלוי-ביצועים.",
+      "url": "https://ie.technion.ac.il/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "lab",
+      "mode": "in-person",
+      "language": "he",
+      "reward": {
+        "type": "cash",
+        "currency": "ILS",
+        "amount": 30,
+        "amountMax": 100,
+        "raw": "30–100 ₪"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-29T02:18:32.477Z",
+      "tags": [
+        "חיפה",
+        "מעבדה"
+      ],
+      "evergreen": true,
+      "titleEn": "Technion behavioral lab",
+      "rewardNote": "מזומן, לרוב 30–100 ₪ למפגש",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
+      "stale": false
+    },
+    {
+      "id": "panel-panel4all",
+      "title": "פאנל פור אול",
+      "summary": "פאנל סקרים ישראלי ותיק. צוברים נקודות על כל סקר וממירים לשוברים/כסף.",
+      "url": "https://www.panel4all.co.il/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "panel",
+      "mode": "online",
+      "language": "he",
+      "reward": {
+        "type": "voucher",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "שובר / כרטיס מתנה"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-29T02:18:32.476Z",
+      "tags": [
+        "מחקרי שוק",
+        "נקודות"
+      ],
+      "evergreen": true,
+      "titleEn": "Panel4All",
+      "rewardNote": "נקודות → שוברים/העברה כספית",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
+      "stale": false
+    },
+    {
+      "id": "panel-ipanel",
+      "title": "iPanel",
+      "summary": "אחד מפאנלי האינטרנט הגדולים בישראל. סקרי דעת קהל ומחקרי שוק בתשלום, לעיתים גם קבוצות מיקוד.",
+      "url": "https://www.ipanel.co.il/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "panel",
+      "mode": "online",
+      "language": "he",
+      "reward": {
+        "type": "voucher",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "שובר / כרטיס מתנה"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-29T02:18:32.476Z",
+      "tags": [
+        "דעת קהל",
+        "מחקרי שוק"
+      ],
+      "evergreen": true,
+      "titleEn": "iPanel",
+      "rewardNote": "נקודות → שוברים/מזומן",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
+      "stale": false
+    },
+    {
+      "id": "panel-sekernet",
+      "title": "סקרנט",
+      "summary": "פאנל סקרים בתשלום בעברית, כולל סקרים קצרים וסקרי צרכנות.",
+      "url": "https://www.sekernet.co.il/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "panel",
+      "mode": "online",
+      "language": "he",
+      "reward": {
+        "type": "voucher",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "שובר / כרטיס מתנה"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-29T02:18:32.476Z",
+      "tags": [
+        "צרכנות"
+      ],
+      "evergreen": true,
+      "titleEn": "Sekernet",
+      "rewardNote": "נקודות/שוברים",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
+      "stale": false
+    },
+    {
+      "id": "panel-toluna-il",
+      "title": "Toluna ישראל",
+      "summary": "קהילת סקרים בינלאומית עם פאנל ישראלי. נקודות לכל סקר, המרה לשוברי מתנה.",
+      "url": "https://il.toluna.com/",
+      "source": "registry",
+      "sourceLabel": "רשימת פאנלים קבועים",
+      "kind": "panel",
+      "mode": "online",
+      "language": "he",
+      "reward": {
+        "type": "voucher",
+        "currency": null,
+        "amount": null,
+        "amountMax": null,
+        "raw": "שובר / כרטיס מתנה"
+      },
+      "paymentConfirmed": true,
+      "location": null,
+      "scope": "israel",
+      "eligibility": {
+        "gender": null,
+        "ageMin": null,
+        "ageMax": null,
+        "requires": [],
+        "countryOnly": null,
+        "notes": []
+      },
+      "formType": "portal",
+      "autofill": false,
+      "postedAt": "2026-12-29T02:18:32.476Z",
+      "tags": [
+        "בינלאומי",
+        "שוברים"
+      ],
+      "evergreen": true,
+      "titleEn": "Toluna Israel",
+      "rewardNote": "נקודות → שוברי מתנה",
+      "firstSeen": "2026-08-19T14:01:09.738Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       },
       "formType": "portal",
       "autofill": false,
-      "postedAt": "2026-12-28T18:53:47.589Z",
+      "postedAt": "2026-12-29T02:18:32.473Z",
       "tags": [
         "אקדמי",
         "סקרים מקוונים",
@@ -544,7 +544,7 @@
       "titleEn": "Midgam Project",
       "rewardNote": "כ-10–60 ₪ לסקר (לפי אורך)",
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -589,7 +589,7 @@
         "NCT00231400"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -626,7 +626,7 @@
         "NCT08016645"
       ],
       "firstSeen": "2026-12-28T18:53:47.582Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -667,7 +667,7 @@
         "NCT07957963"
       ],
       "firstSeen": "2026-11-24T17:29:48.219Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -706,7 +706,7 @@
         "NCT04477785"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -744,7 +744,7 @@
         "NCT03334708"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -784,7 +784,7 @@
         "NCT07995286"
       ],
       "firstSeen": "2026-12-16T01:00:57.170Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -821,7 +821,7 @@
         "NCT06605079"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -859,7 +859,7 @@
         "NCT06605079"
       ],
       "firstSeen": "2026-12-15T04:56:31.186Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -898,7 +898,7 @@
         "NCT07057986"
       ],
       "firstSeen": "2026-12-09T20:37:04.881Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -939,7 +939,7 @@
         "NCT07831213"
       ],
       "firstSeen": "2026-12-08T20:15:21.052Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -980,7 +980,7 @@
         "NCT07962968"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1019,7 +1019,7 @@
         "NCT06580327"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1060,7 +1060,7 @@
         "NCT07950579"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1099,7 +1099,7 @@
         "NCT06494280"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1140,7 +1140,7 @@
         "NCT06325007"
       ],
       "firstSeen": "2026-12-02T08:47:43.513Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1180,7 +1180,7 @@
         "NCT06990906"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1222,7 +1222,7 @@
         "NCT07763990"
       ],
       "firstSeen": "2026-11-27T18:50:37.082Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1259,7 +1259,7 @@
         "NCT02023073"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1296,7 +1296,7 @@
         "NCT07474987"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1336,7 +1336,7 @@
         "NCT03304314"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1377,7 +1377,7 @@
         "NCT07958977"
       ],
       "firstSeen": "2026-11-25T22:24:45.787Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1414,7 +1414,7 @@
         "NCT02030366"
       ],
       "firstSeen": "2026-11-23T21:12:59.354Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1454,7 +1454,7 @@
         "NCT04970056"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1491,7 +1491,7 @@
         "NCT07879040"
       ],
       "firstSeen": "2026-10-16T12:17:25.782Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1531,7 +1531,7 @@
         "NCT05735704"
       ],
       "firstSeen": "2026-10-15T13:19:38.632Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1570,7 +1570,7 @@
         "NCT05024188"
       ],
       "firstSeen": "2026-10-13T15:52:24.312Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1609,7 +1609,7 @@
         "NCT07868861"
       ],
       "firstSeen": "2026-10-09T16:06:06.963Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1649,7 +1649,7 @@
         "NCT03762512"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1688,7 +1688,7 @@
         "NCT07594613"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1728,7 +1728,7 @@
         "NCT07628764"
       ],
       "firstSeen": "2026-10-08T16:22:58.485Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1768,7 +1768,7 @@
         "NCT05224726"
       ],
       "firstSeen": "2026-09-30T13:35:29.841Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1810,7 +1810,7 @@
         "NCT07759895"
       ],
       "firstSeen": "2026-09-29T15:41:16.519Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1851,7 +1851,7 @@
         "NCT07703917"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1889,7 +1889,7 @@
         "NCT05963711"
       ],
       "firstSeen": "2026-09-23T16:47:04.703Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1926,7 +1926,7 @@
         "NCT05923944"
       ],
       "firstSeen": "2026-09-18T14:56:04.911Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -1965,7 +1965,7 @@
         "NCT06494826"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2005,7 +2005,7 @@
         "NCT06849037"
       ],
       "firstSeen": "2026-09-15T13:27:03.422Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2048,7 +2048,7 @@
         "NCT07808983"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2087,7 +2087,7 @@
         "NCT07808892"
       ],
       "firstSeen": "2026-09-09T14:27:06.867Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2126,7 +2126,7 @@
         "NCT07725237"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2167,7 +2167,7 @@
         "NCT06049784"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2207,7 +2207,7 @@
         "NCT03626844"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2247,7 +2247,7 @@
         "NCT06681246"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2289,7 +2289,7 @@
         "NCT05837884"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2332,7 +2332,7 @@
         "NCT07714902"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2376,7 +2376,7 @@
         "NCT06235749"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2418,7 +2418,7 @@
         "NCT07362992"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2457,7 +2457,7 @@
         "NCT07311395"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2498,7 +2498,7 @@
         "NCT06963047"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2537,7 +2537,7 @@
         "NCT07620002"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2575,7 +2575,7 @@
         "NCT07620067"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2621,7 +2621,7 @@
         "NCT06764693"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
@@ -2660,7 +2660,7 @@
         "NCT07321171"
       ],
       "firstSeen": "2026-08-19T14:01:09.738Z",
-      "lastSeen": "2026-12-28T18:53:47.582Z",
+      "lastSeen": "2026-12-29T02:18:32.466Z",
       "stale": false
     },
     {
